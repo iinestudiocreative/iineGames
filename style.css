@@ -676,6 +676,38 @@ nav {
 .discover-link:is(:hover, :focus-visible) { background: var(--discover-hover) }
 .discover-link svg { transition: transform .2s ease }
 .discover-link:is(:hover, :focus-visible) svg { transform: translateX(3px) }
+.lens-section {
+    background: linear-gradient(90deg, #090b12f5 0%, #090b12cc 31%, #090b1200 70%),
+        #090b12 url('assets/lens-sillage/home-cover.webp') center / cover no-repeat;
+    scroll-margin-top: 76px;
+}
+.lens-home-content {
+    display: flex;
+    align-items: center;
+}
+.lens-section .game-info {
+    width: min(100%, 35rem);
+    text-align: left;
+}
+.lens-section .description {
+    color: #cccdd6;
+    margin-inline: 0;
+    padding-inline: 0;
+}
+.lens-card-discover {
+    --discover-hover: #3f2a1e;
+    color: #ffe1c3;
+    border-color: #bb855d;
+    background: #2a1b16;
+}
+@media (max-width: 968px) {
+    .game-section.lens-section {
+        background: linear-gradient(0deg, #090b12f0 4%, #090b12b5 42%, #090b1200 84%),
+            #090b12 url('assets/lens-sillage/home-cover.webp') 77% center / cover no-repeat;
+        padding-top: clamp(14rem, 49vw, 24rem);
+    }
+    .lens-section .cta-buttons { justify-content: flex-start }
+}
 @media (prefers-reduced-motion: reduce) {
     .discover-link, .discover-link svg { transition: none }
 }

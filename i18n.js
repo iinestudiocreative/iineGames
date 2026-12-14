@@ -107,6 +107,12 @@ const resources = {
                 description: 'Sélectionnez les passages à garder, posez vos repères et exportez une séquence éditable dans Adobe Premiere Pro. Vos vidéos restent sur votre ordinateur.',
                 platforms: 'Application pour Mac Apple Silicon'
             },
+            lens: {
+                slogan: 'Des reflets optiques animés dans Premiere Pro.',
+                description: 'Choisissez parmi 16 styles, réglez chaque élément séparément et faites réagir le flare à la luminosité de votre plan.',
+                platforms: 'Plug-in natif pour Adobe Premiere Pro sur Mac Apple Silicon',
+                discover: 'Découvrir'
+            },
             portfolio: {
                 interfacePreview: "Aperçu de l'Interface"
             },
@@ -215,6 +221,12 @@ const resources = {
                 description: 'Pick the takes you want to keep, add markers, and export an editable sequence for Adobe Premiere Pro. Your footage stays on your computer.',
                 platforms: 'App for Mac with Apple silicon'
             },
+            lens: {
+                slogan: 'Animated lens flares inside Premiere Pro.',
+                description: 'Choose from 16 styles, control each element independently, and make the flare react to the brightness of your footage.',
+                platforms: 'Native Adobe Premiere Pro plug-in for Apple Silicon Macs',
+                discover: 'Discover'
+            },
             portfolio: {
                 interfacePreview: 'Interface Preview'
             },
@@ -318,6 +330,12 @@ const resources = {
                 slogan: '撮影素材から、すぐに編集できるシーケンスへ。',
                 description: '使いたいカットを選び、マーカーを追加して、Adobe Premiere Proで編集できるシーケンスを書き出せます。映像素材はお使いのパソコンに保存されたままです。',
                 platforms: 'Appleシリコン搭載のMac向けアプリ'
+            },
+            lens: {
+                slogan: 'Premiere Proでレンズフレアをアニメーション。',
+                description: '16種類のスタイルから選び、各要素を個別に調整。映像の明るさに反応するフレアを作れます。',
+                platforms: 'Appleシリコン搭載Mac向けAdobe Premiere Proネイティブプラグイン',
+                discover: '詳しく見る'
             },
             portfolio: {
                 interfacePreview: 'インターフェース・プレビュー',

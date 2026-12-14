@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Lens Sillage, plug-in de lens flare pour Adobe Premiere Pro sur Mac Apple Silicon. Découvrez 16 styles, les trajectoires animées et l’occlusion par masque.">
+  <title>Lens Sillage · iineGames</title>
+  <link rel="icon" type="image/png" href="assets/Logo/Logo%20Circle_iineGames_white.png">
+  <link rel="stylesheet" href="assets/site-chrome.css">
+  <link rel="stylesheet" href="assets/lens-sillage/presentation.css?v=6">
+  <script defer src="assets/site-chrome.js"></script>
+  <script defer src="assets/lens-sillage/language.js?v=6"></script>
+  <script defer src="assets/lens-sillage/gallery.js?v=2"></script>
+</head>
+<body id="top">
+  <header class="lens-header" data-scroll-header>
+    <nav class="lens-wrap">
+      <a class="lens-home" href="index.html#lens-sillage"><img src="assets/Logo/iineGames_white.png" alt="iineGames" width="112" height="18"></a>
+      <label class="site-language" data-language-picker></label>
+      <a class="lens-back-top" href="#top" aria-label="Retour en haut" data-lens-label="backTop">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="lens-hero" aria-labelledby="lens-name">
+      <img class="lens-hero-image" src="assets/lens-sillage/cobalt.webp" width="1080" height="560" alt="" fetchpriority="high">
+      <div class="lens-wrap lens-intro">
+        <p class="lens-kicker" data-lens="host">Plug-in natif pour Adobe Premiere Pro sur Mac Apple Silicon</p>
+        <h1 id="lens-name">Lens Sillage</h1>
+        <p class="lens-lede" data-lens="intro">Façonnez chaque reflet et faites réagir le flare à la lumière de votre plan, directement dans Premiere Pro.</p>
+        <div class="lens-actions">
+          <a class="lens-discover" href="#styles">
+            <span data-lens="browse">Voir les 16 styles</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a class="lens-settings-link" href="#en-situation" data-lens="sceneLink">Voir en situation</a>
+          <a class="lens-settings-link" href="#reglages" data-lens="settings">Explorer les réglages</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="lens-wrap lens-gallery" id="styles" aria-labelledby="style-heading">
+      <h2 id="style-heading" data-lens="styles">16 styles de lumière</h2>
+      <p class="lens-section-copy" data-lens="stylesCopy">Sélectionnez une vignette pour voir le flare en grand.</p>
+      <div class="lens-style-browser">
+        <figure class="lens-style-preview">
+          <div class="lens-style-view">
+            <img src="assets/lens-sillage/azure.webp" width="648" height="336" loading="lazy" alt="">
+            <span class="lens-preview-format" hidden>9:16</span>
+          </div>
+          <figcaption class="lens-style-meta">
+            <h3 id="lens-preview-name" aria-live="polite">Azuré anamorphique</h3>
+            <a class="lens-preview-demo" href="#scene-azure" data-lens="sceneLink">Voir en situation</a>
+          </figcaption>
+        </figure>
+        <ul class="lens-style-list">
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="true" data-scene="#scene-azure">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/azure.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="azure">Azuré anamorphique</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/amber-backlight.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="amberBacklight">Contre-jour ambré</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/emerald.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="emerald">Verre émeraude</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/pearl.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="pearl">Prisme perle</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/electric-violet.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="electricViolet">Violet électrique</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false" data-scene="#scene-copper">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/copper.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="copper">Pilier cuivre</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/boreal.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="boreal">Boréal bleu</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/polar.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="polar">Spectre polaire</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false" data-scene="#scene-nocturnal">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/nocturnal.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="nocturnal">Phare nocturne</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false" data-scene="#scene-cyan">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/cyan.webp" width="1050" height="544" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="cyan">Cyan fragmenté</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/cobalt.webp" width="1080" height="560" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="cobalt">Éventail cobalt</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/side-indigo.webp" width="648" height="336" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="indigo">Indigo latéral</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false">
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/opal-glass.webp" width="1050" height="544" loading="lazy" alt="">
+              </span>
+              <span class="lens-style-name" data-lens="glass">Verre opalin</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false" data-portrait>
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/amber.webp" width="324" height="576" loading="lazy" alt="">
+                <span class="lens-style-format">9:16</span>
+              </span>
+              <span class="lens-style-name" data-lens="amber">Arc ambré</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false" data-portrait>
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/vertical-cobalt.webp" width="324" height="576" loading="lazy" alt="">
+                <span class="lens-style-format">9:16</span>
+              </span>
+              <span class="lens-style-name" data-lens="streak">Traînée verticale cobalt</span>
+            </button>
+          </li>
+          <li>
+            <button class="lens-style-choice" type="button" aria-pressed="false" data-portrait>
+              <span class="lens-style-thumb">
+                <img src="assets/lens-sillage/opal-veil.webp" width="324" height="576" loading="lazy" alt="">
+                <span class="lens-style-format">9:16</span>
+              </span>
+              <span class="lens-style-name" data-lens="veil">Voile opalin</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="lens-wrap lens-cinema" id="en-situation" aria-labelledby="cinema-heading">
+      <h2 id="cinema-heading" data-lens="sceneHeading">Les flares en situation</h2>
+      <p class="lens-section-copy" data-lens="sceneIntro">Comparez quatre plans de fiction avec et sans le rendu Lens Sillage.</p>
+      <div class="lens-cinema-grid">
+        <figure class="lens-film" id="scene-azure">
+          <div class="lens-film-shot">
+            <img src="assets/lens-sillage/cinema/azure-scene.webp" width="1536" height="1024" loading="lazy"
+                 alt="Un vaisseau dans un hangar orbital, devant la courbe d’une planète." data-lens-alt="sceneAzureAlt">
+            <img class="lens-film-effect" src="assets/lens-sillage/cinema/azure-flare.webp" width="1536" height="1024" loading="lazy" alt="">
+          </div>
+          <figcaption>
+            <h3 id="scene-azure-name" data-lens="azure">Azuré anamorphique</h3>
+            <label class="lens-film-switch">
+              <input type="checkbox" role="switch" checked aria-labelledby="scene-azure-switch scene-azure-name">
+              <span id="scene-azure-switch" data-lens="sceneSwitch">Flare</span>
+            </label>
+          </figcaption>
+        </figure>
+        <figure class="lens-film" id="scene-copper">
+          <div class="lens-film-shot">
+            <img src="assets/lens-sillage/cinema/copper-scene.webp" width="1536" height="1024" loading="lazy"
+                 alt="Un rayon cuivré descend des nuages sur une ville futuriste au loin." data-lens-alt="sceneCopperAlt">
+            <img class="lens-film-effect" src="assets/lens-sillage/cinema/copper-flare.webp" width="1536" height="1024" loading="lazy" alt="">
+          </div>
+          <figcaption>
+            <h3 id="scene-copper-name" data-lens="copper">Pilier cuivre</h3>
+            <label class="lens-film-switch">
+              <input type="checkbox" role="switch" checked aria-labelledby="scene-copper-switch scene-copper-name">
+              <span id="scene-copper-switch" data-lens="sceneSwitch">Flare</span>
+            </label>
+          </figcaption>
+        </figure>
+        <figure class="lens-film" id="scene-cyan">
+          <div class="lens-film-shot">
+            <img src="assets/lens-sillage/cinema/cyan-scene.webp" width="1536" height="1024" loading="lazy"
+                 alt="Deux personnages se cachent dans un parking humide tandis qu’une voiture approche." data-lens-alt="sceneCyanAlt">
+            <img class="lens-film-effect" src="assets/lens-sillage/cinema/cyan-flare.webp" width="1536" height="1024" loading="lazy" alt="">
+          </div>
+          <figcaption>
+            <h3 id="scene-cyan-name" data-lens="cyan">Cyan fragmenté</h3>
+            <label class="lens-film-switch">
+              <input type="checkbox" role="switch" checked aria-labelledby="scene-cyan-switch scene-cyan-name">
+              <span id="scene-cyan-switch" data-lens="sceneSwitch">Flare</span>
+            </label>
+          </figcaption>
+        </figure>
+        <figure class="lens-film" id="scene-nocturnal">
+          <div class="lens-film-shot">
+            <img src="assets/lens-sillage/cinema/nocturnal-scene.webp" width="1536" height="1024" loading="lazy"
+                 alt="Deux personnes se font face sur un quai de gare éclairé par un lampadaire." data-lens-alt="sceneNocturnalAlt">
+            <img class="lens-film-effect" src="assets/lens-sillage/cinema/nocturnal-flare.webp" width="1536" height="1024" loading="lazy" alt="">
+          </div>
+          <figcaption>
+            <h3 id="scene-nocturnal-name" data-lens="nocturnal">Phare nocturne</h3>
+            <label class="lens-film-switch">
+              <input type="checkbox" role="switch" checked aria-labelledby="scene-nocturnal-switch scene-nocturnal-name">
+              <span id="scene-nocturnal-switch" data-lens="sceneSwitch">Flare</span>
+            </label>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="lens-controls" id="reglages" aria-labelledby="controls-heading">
+      <div class="lens-wrap lens-control-content">
+        <ul class="lens-components" aria-label="Éléments optiques du flare" data-lens-label="componentList">
+          <li>
+            <img src="assets/lens-sillage/components/core.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentCore">Noyau</span>
+          </li>
+          <li>
+            <img src="assets/lens-sillage/components/halo.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentHalo">Halo</span>
+          </li>
+          <li>
+            <img src="assets/lens-sillage/components/rays.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentRays">Rayons</span>
+          </li>
+          <li>
+            <img src="assets/lens-sillage/components/streak.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentStreak">Traînée</span>
+          </li>
+          <li>
+            <img src="assets/lens-sillage/components/ghosts.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentGhosts">Reflets</span>
+          </li>
+          <li>
+            <img src="assets/lens-sillage/components/dispersion.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentDispersion">Dispersion chromatique</span>
+          </li>
+          <li>
+            <img src="assets/lens-sillage/components/dust.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentDust">Poussières</span>
+          </li>
+          <li>
+            <img src="assets/lens-sillage/components/scratches.webp" width="720" height="176" loading="lazy" alt="">
+            <span data-lens="componentScratches">Rayures</span>
+          </li>
+        </ul>
+        <div class="lens-control-copy">
+          <h2 id="controls-heading" data-lens="controlTitle">Façonnez la lumière jusque dans les détails</h2>
+          <dl>
+            <div>
+              <dt data-lens="placement">Réglez chaque élément séparément</dt>
+              <dd data-lens="placementCopy">Placez la source, le halo et les rayons indépendamment. Décalez les traînées et les reflets, puis animez leurs réglages avec les images clés de Premiere Pro.</dd>
+            </div>
+            <div>
+              <dt data-lens="trigger">Déclenchez le flare à partir de la vidéo</dt>
+              <dd data-lens="triggerCopy">Placez la source sur un phare, un reflet ou une autre zone lumineuse. Le flare apparaît ou s’atténue automatiquement selon la luminosité de la vidéo autour de ce point, avec un seuil réglable.</dd>
+            </div>
+            <div>
+              <dt data-lens="detail">Personnalisez le moindre détail</dt>
+              <dd data-lens="detailCopy">Réglez la forme du halo, l’angle des rayons et la dispersion des couleurs. Dosez le scintillement, les poussières et les rayures, ou masquez ces détails pour épurer le rendu.</dd>
+            </div>
+          </dl>
+        </div>
+        <dl class="lens-secondary-controls" id="exemples-reglages">
+          <div>
+            <dt data-lens="occlusion">Occlusion par masque</dt>
+            <dd>
+              <div class="lens-control-comparison">
+                <figure>
+                  <div class="lens-film-shot">
+                    <img src="assets/lens-sillage/cinema/cyan-scene.webp" width="1536" height="1024" loading="lazy" alt="">
+                    <img class="lens-film-effect" src="assets/lens-sillage/cinema/cyan-flare.webp" width="1536" height="1024" loading="lazy" alt="">
+                  </div>
+                  <figcaption data-lens="exampleUnmasked">Sans masque</figcaption>
+                </figure>
+                <figure>
+                  <div class="lens-film-shot">
+                    <img src="assets/lens-sillage/cinema/cyan-scene.webp" width="1536" height="1024" loading="lazy" alt="">
+                    <img class="lens-film-effect" src="assets/lens-sillage/controls/masked.webp" width="768" height="512" loading="lazy" alt="">
+                    <span class="lens-mask-outline" aria-hidden="true"></span>
+                  </div>
+                  <figcaption data-lens="exampleMasked">Avec masque</figcaption>
+                </figure>
+              </div>
+              <p data-lens="occlusionCopy">Atténuez le flare lorsqu’un sujet passe devant la source. Utilisez une forme intégrée, l’alpha du clip ou un cache en luminance.</p>
+            </dd>
+          </div>
+          <div>
+            <dt data-lens="response">Réaction dans le cadre</dt>
+            <dd>
+              <div class="lens-control-comparison">
+                <figure>
+                  <div class="lens-film-shot">
+                    <img src="assets/lens-sillage/controls/center.webp" width="768" height="512" loading="lazy"
+                         alt="Flare bleu discret au centre." data-lens-alt="exampleCenterAlt">
+                  </div>
+                  <figcaption data-lens="exampleCenter">Au centre</figcaption>
+                </figure>
+                <figure>
+                  <div class="lens-film-shot">
+                    <img src="assets/lens-sillage/controls/edge.webp" width="768" height="512" loading="lazy"
+                         alt="Flare plus grand, plus lumineux et plus chaud près du bord droit." data-lens-alt="exampleEdgeAlt">
+                  </div>
+                  <figcaption data-lens="exampleEdge">Près du bord</figcaption>
+                </figure>
+              </div>
+              <p data-lens="responseCopy">Faites varier l’intensité, la taille, l’angle ou la teinte quand la lumière approche du centre ou des bords de l’image.</p>
+            </dd>
+          </div>
+          <div>
+            <dt data-lens="blend">Composition sur votre plan</dt>
+            <dd>
+              <div class="lens-control-comparison">
+                <figure>
+                  <div class="lens-film-shot">
+                    <img src="assets/lens-sillage/cinema/nocturnal-scene.webp" width="1536" height="1024" loading="lazy" alt="">
+                    <img class="lens-film-effect" src="assets/lens-sillage/cinema/nocturnal-flare.webp" width="1536" height="1024" loading="lazy" alt="">
+                  </div>
+                  <figcaption data-lens="exampleScreen">Mode Écran</figcaption>
+                </figure>
+                <figure>
+                  <div class="lens-film-shot">
+                    <img src="assets/lens-sillage/cinema/nocturnal-flare.webp" width="1536" height="1024" loading="lazy" alt="">
+                  </div>
+                  <figcaption data-lens="exampleBlack">Flare sur noir</figcaption>
+                </figure>
+              </div>
+              <p data-lens="blendCopy">Intégrez le flare en mode Addition ou Écran, ou isolez-le sur fond transparent ou noir.</p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="lens-wrap site-product-footer">
+    <a class="studio-mark" href="https://iinestudio.com/" aria-label="iineStudio"></a>
+    <span>© 2026 iineGames / iineStudio</span>
+  </footer>
+</body>
+</html>

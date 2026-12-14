@@ -22,22 +22,22 @@ const derushCopy = {
     "お気に入りのカットを選んで名前を付け、冒頭の見せ方やテンポ、締めくくりを言葉にします。編集プランをお好きなAIアシスタントに貼り付けると、最初のシーケンスを提案してくれます。"
   ],
   aiFinish: [
-    "Réimportez sa proposition dans Dérush Studio sur Mac, puis ouvrez le XML dans Premiere Pro. En quelques clics, vous pouvez viser 70 % du montage que vous avez en tête et affiner le rythme et les finitions sur votre timeline.",
-    "Bring the suggested edit back into Dérush Studio on Mac, then open the XML in Premiere Pro. In a few clicks, aim for a rough cut that’s 70% of the way toward your vision. Fine-tune the pacing and finishing touches on your timeline.",
-    "提案をMac版Dérush Studioに読み込み、XMLをPremiere Proで開きます。数クリックでイメージの7割を形にすることを目指し、タイムラインでテンポや仕上げを調整できます。"
+    "Réimportez sa proposition dans DérushStudio sur Mac, puis ouvrez le XML dans Premiere Pro. En quelques clics, vous pouvez viser 70 % du montage que vous avez en tête et affiner le rythme et les finitions sur votre timeline.",
+    "Bring the suggested edit back into DérushStudio on Mac, then open the XML in Premiere Pro. In a few clicks, aim for a rough cut that’s 70% of the way toward your vision. Fine-tune the pacing and finishing touches on your timeline.",
+    "提案をMac版DérushStudioに読み込み、XMLをPremiere Proで開きます。数クリックでイメージの7割を形にすることを目指し、タイムラインでテンポや仕上げを調整できます。"
   ],
   aiIntent: ["Intention de montage", "Editing brief", "編集のイメージ"],
   aiExample: ["« Ouvrir sur le lac, accélérer sur la crête, terminer sur le reflet. »", "“Open on the lake, pick up the pace on the ridge, and end on the reflection.”", "「湖から始め、稜線でテンポを上げ、水面の反射で締めくくる。」"],
   aiSequence: ["Première séquence", "Rough cut", "ラフカット"],
-  workspacePreview: ["Dérush Studio avec la visionneuse, trois passages notés et leurs sélections sur la timeline.", "Dérush Studio with its viewer, three rated clips, and their selections on the timeline.", "Dérush Studioのプレビュー画面。評価付きの3つのカットとタイムライン上の選択範囲が表示されています。"],
+  workspacePreview: ["DérushStudio avec la visionneuse, trois passages notés et leurs sélections sur la timeline.", "DérushStudio with its viewer, three rated clips, and their selections on the timeline.", "DérushStudioのプレビュー画面。評価付きの3つのカットとタイムライン上の選択範囲が表示されています。"],
   questions: ["Questions fréquentes", "Common questions", "よくある質問"],
   q3: ["Comment importer le XML dans Premiere Pro ?", "How do I import XML into Premiere Pro?", "Premiere ProでXMLを読み込むには？"],
-  a3: ["Dans Dérush Studio, exportez le XML des passages. Dans Premiere Pro, choisissez Fichier → Importer. Si les médias sont hors ligne, utilisez Lier les médias → Localiser et sélectionnez les fichiers d’origine.", "Export your selected clips as XML from Dérush Studio. In Premiere Pro, choose File → Import. If media is offline, choose Link Media → Locate and select the original files.", "Dérush Studioから選択したカットのXMLを書き出します。Premiere Proで「ファイル」→「読み込み」を選択します。素材がオフラインの場合は「メディアをリンク」→「検索」で元のファイルを指定します。"],
+  a3: ["Dans DérushStudio, exportez le XML des passages. Dans Premiere Pro, choisissez Fichier → Importer. Si les médias sont hors ligne, utilisez Lier les médias → Localiser et sélectionnez les fichiers d’origine.", "Export your selected clips as XML from DérushStudio. In Premiere Pro, choose File → Import. If media is offline, choose Link Media → Locate and select the original files.", "DérushStudioから選択したカットのXMLを書き出します。Premiere Proで「ファイル」→「読み込み」を選択します。素材がオフラインの場合は「メディアをリンク」→「検索」で元のファイルを指定します。"],
   qFolders: ["Puis-je garder mes dossiers de tournage ?", "Can I keep my footage folders?", "撮影素材のフォルダ分けを維持できますか？"],
   aFolders: [
-    "Sur Mac, glissez vos dossiers de rushs dans Dérush Studio. Chaque dossier garde son groupe dans la bibliothèque. Vous pouvez le renommer dans l’application et le replier pour retrouver plus vite vos plans. Les miniatures se chargent automatiquement.",
-    "Drag your footage folders into Dérush Studio on Mac. Each folder keeps its own group in the library. Rename or collapse groups to find your clips faster. Thumbnails load automatically.",
-    "Mac版Dérush Studioに素材フォルダをドラッグすると、ライブラリ内でフォルダごとに整理されます。名前を付け替えたり、折りたたんだりして、必要なカットを探せます。サムネイルは自動で読み込まれます。"
+    "Sur Mac, glissez vos dossiers de rushs dans DérushStudio. Chaque dossier garde son groupe dans la bibliothèque. Vous pouvez le renommer dans l’application et le replier pour retrouver plus vite vos plans. Les miniatures se chargent automatiquement.",
+    "Drag your footage folders into DérushStudio on Mac. Each folder keeps its own group in the library. Rename or collapse groups to find your clips faster. Thumbnails load automatically.",
+    "Mac版DérushStudioに素材フォルダをドラッグすると、ライブラリ内でフォルダごとに整理されます。名前を付け替えたり、折りたたんだりして、必要なカットを探せます。サムネイルは自動で読み込まれます。"
   ],
   qProjects: ["Puis-je reprendre mon dérushage plus tard ?", "Can I pick up where I left off?", "作業を後から再開できますか？"],
   aProjects: [
