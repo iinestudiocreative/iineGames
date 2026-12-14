@@ -100,73 +100,6 @@ nav {
     gap: 20px;
 }
 
-.lang-selector {
-    position: relative;
-}
-
-.lang-dropdown {
-    position: absolute;
-    top: calc(100% + 15px);
-    right: 0;
-    background: rgba(10, 10, 10, 0.95);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 12px;
-    padding: 10px 0;
-    min-width: 140px;
-    display: flex;
-    flex-direction: column;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-10px);
-    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    z-index: 3000;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-}
-
-.lang-dropdown.open {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-}
-
-.lang-item {
-    background: none;
-    border: none;
-    color: #888;
-    padding: 12px 20px;
-    text-align: left;
-    font-family: 'Outfit', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    width: 100%;
-}
-
-.lang-item:hover {
-    color: white;
-    background: rgba(255, 255, 255, 0.05);
-}
-
-.lang-item.active {
-    color: var(--accent-neon, #70e8f6);
-}
-
-.lang-item.active::before {
-    content: '';
-    display: inline-block;
-    width: 6px;
-    height: 6px;
-    background: var(--accent-neon, #70e8f6);
-    border-radius: 50%;
-    margin-right: 10px;
-    box-shadow: 0 0 8px var(--accent-neon, #70e8f6);
-}
-
-
 .icon-btn {
     background: none;
     border: none;
@@ -706,6 +639,56 @@ nav {
 .snake-bg .container {
     position: relative;
     z-index: 1;
+}
+
+.derush-section {
+    background: radial-gradient(ellipse at 75% 48%, #2f204e, #15101e 48%, #0d0b12 80%);
+    scroll-margin-top: 76px;
+}
+
+.derush-section .description {
+    font-size: 1rem;
+}
+
+.derush-platforms {
+    color: #d7c6f5;
+    font-size: 0.95rem;
+    margin: 0 0 1.25rem;
+}
+
+.discover-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--discover-bg);
+    color: var(--discover-ink);
+}
+.derush-discover {
+    --discover-bg: #c4adff;
+    --discover-hover: #e0d3ff;
+    --discover-ink: #160d26;
+}
+.easytrip-discover {
+    --discover-bg: #b7f1d9;
+    --discover-hover: #d5fae9;
+    --discover-ink: #102b24;
+}
+.discover-link:is(:hover, :focus-visible) { background: var(--discover-hover) }
+.discover-link svg { transition: transform .2s ease }
+.discover-link:is(:hover, :focus-visible) svg { transform: translateX(3px) }
+@media (prefers-reduced-motion: reduce) {
+    .discover-link, .discover-link svg { transition: none }
+}
+
+.derush-art {
+    display: grid;
+    place-items: center;
+}
+
+.derush-art svg {
+    width: clamp(92px, 20vw, 184px);
+    height: auto;
+    filter: drop-shadow(0 16px 40px #08060e80);
 }
 
 .art-layer {

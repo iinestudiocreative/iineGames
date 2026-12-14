@@ -1,356 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EasyTrip | Planifiez, Voyagez, Partagez</title>
-    <meta name="description"
-        content="EasyTrip : Le compagnon de toutes vos aventures. Planifiez vos itinéraires et organisez vos sorties en groupe en toute simplicité.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=11">
-    <link rel="icon" type="image/png" href="assets/Logo/Logo Circle_iineGames_white.png">
-    <style>
-        /* EasyTrip Specific Styles */
-        .easytrip-hero {
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            overflow: hidden;
-            padding: 120px 20px 80px;
-        }
-
-        .easytrip-hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: url('assets/easyTrip/Background/Main1.jpg') no-repeat center center/cover;
-            filter: brightness(0.35);
-            z-index: -1;
-        }
-
-        .hero-container {
-            max-width: 900px;
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 40px;
-        }
-
-        .et-content {
-            flex: 1;
-        }
-
-        .et-logo-container {
-            margin-bottom: 20px;
-            display: flex;
-            justify-content: center;
-        }
-
-        .et-main-logo {
-            max-width: 300px;
-            height: auto;
-            filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.1));
-        }
-
-        .et-title {
-            display: none;
-            /* Hidden when using logo image */
-        }
-
-        .et-subtitle {
-            font-size: clamp(20px, 4vw, 32px);
-            font-weight: 600;
-            margin-bottom: 15px;
-            color: white;
-        }
-
-        .et-tagline {
-            font-size: clamp(16px, 2vw, 20px);
-            color: #a0a0a5;
-            margin-bottom: 40px;
-            font-weight: 300;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        /* Buttons Container */
-        .download-buttons {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin-bottom: 0;
-            /* Removed margin to bring image closer */
-        }
-
-        .btn-download {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            padding: 0 20px;
-            border-radius: 8px;
-            /* Matches Google Play Badge radius */
-            text-decoration: none;
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            border: 0.8px solid #a6a6a6;
-            /* Subtle grey stroke like official badge */
-            background: #000000;
-            box-sizing: border-box;
-        }
-
-        .btn-download:hover {
-            transform: translateY(-5px);
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(255, 255, 255, 0.2);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
-        }
-
-        .btn-download .icon {
-            width: 24px;
-            height: 24px;
-        }
-
-        .btn-text {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            text-align: left;
-        }
-
-        .btn-label {
-            font-size: 9px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            color: #ffffff;
-            opacity: 0.9;
-            margin-bottom: -1px;
-            font-family: sans-serif;
-        }
-
-        .btn-main {
-            font-size: 15px;
-            font-weight: 600;
-            color: white;
-            font-family: sans-serif;
-        }
-
-        .btn-google-play-official {
-            display: inline-block;
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            margin-top: -7px;
-            /* Shifted up as requested */
-        }
-
-        .btn-google-play-official:hover {
-            transform: translateY(-5px) scale(1.02);
-        }
-
-        .play-badge {
-            height: 65px;
-            /* Increased from 50px (approx +30%) */
-            width: auto;
-        }
-
-        .btn-web {
-            height: 49.7px;
-            /* Reduced by ~1.5% from 50.5px */
-            width: 167.5px;
-            /* Reduced by ~1.5% from 170px */
-            justify-content: center;
-            gap: 10px;
-        }
-
-        .btn-web .btn-text {
-            margin-top: 4px;
-            /* Lowered code by another 2px (total 4px) */
-        }
-
-        .btn-web .btn-label {
-            font-size: 8.5px;
-            margin-bottom: -4px;
-        }
-
-        .btn-web .btn-main {
-            font-size: 15px;
-        }
-
-        .btn-web .icon svg {
-            width: 26px;
-            height: 26px;
-            margin-top: -2px;
-            /* Lowered icon by 1px (from -3px to -2px) */
-        }
-
-        /* Legal Section */
-        .legal-links {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin-top: 40px;
-            padding-top: 30px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .legal-link {
-            color: #666;
-            text-decoration: none;
-            font-size: 13px;
-            transition: color 0.2s;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .legal-link:hover {
-            color: #aaa;
-        }
-
-        /* Direct UI Image */
-        .hero-mockup {
-            max-width: 700px;
-            /* Smaller as requested */
-            width: 90%;
-            margin: -10px auto 0;
-            /* Negative margin to pull it as close as possible without overlap */
-            border-radius: 0;
-            overflow: visible;
-            box-shadow: none;
-            /* Removed the shadow "box" */
-            border: none;
-            /* Removed the border */
-        }
-
-        .hero-mockup img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        @media (max-width: 768px) {
-            .legal-links {
-                flex-direction: column;
-                gap: 15px;
-                border: none;
-            }
-
-            .download-buttons {
-                flex-direction: column;
-                align-items: center;
-                /* Changed from stretch to center */
-                max-width: 100%;
-                margin: 0 auto 40px;
-                gap: 15px;
-                /* Added gap for better spacing */
-            }
-
-            .btn-google-play-official {
-                margin-top: 0;
-                /* Clear the negative margin on mobile */
-            }
-
-            .btn-web {
-                width: 195px;
-                /* Match approximate visual width of Play badge */
-            }
-        }
-
-        /* Beta Section Styles */
-        .beta-section {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 16px;
-            padding: 30px;
-            margin: 20px auto 40px;
-            max-width: 600px;
-            text-align: left;
-            backdrop-filter: blur(10px);
-        }
-
-        .beta-title {
-            color: #4CAF50;
-            font-size: 18px;
-            font-weight: 600;
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .beta-description {
-            font-size: 14px;
-            color: #d1d1d6;
-            line-height: 1.6;
-            margin-bottom: 20px;
-        }
-
-        .beta-steps {
-            list-style: none;
-            padding: 0;
-            margin-bottom: 20px;
-        }
-
-        .beta-step-item {
-            margin-bottom: 12px;
-        }
-
-        .beta-link {
-            color: #64B5F6;
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        .beta-link:hover {
-            color: #90CAF9;
-            text-decoration: underline;
-        }
-
-        .beta-note {
-            font-size: 12px;
-            color: #8e8e93;
-            font-style: italic;
-            border-left: 2px solid #4CAF50;
-            padding-left: 10px;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0e14">
+  <title>EasyTrip · iineGames</title>
+  <meta name="description" content="Tracez votre itinéraire, organisez les étapes et partagez le même plan avec ceux qui partent avec vous.">
+  <link rel="icon" type="image/png" href="assets/Logo/Logo%20Circle_iineGames_white.png">
+  <link rel="stylesheet" href="style.css?v=site-3">
+  <link rel="stylesheet" href="assets/site-chrome.css">
+  <link rel="stylesheet" href="assets/easyTrip/presentation.css">
+  <script defer src="assets/site-chrome.js"></script>
+  <script defer src="i18n.js?v=site-3"></script>
+  <script defer src="main.js"></script>
+  <script defer src="assets/easyTrip/presentation.js"></script>
 </head>
-
-<body>
-    <header id="header">
+<body class="easytrip-page">
+    <header id="header" data-scroll-header>
         <nav>
             <a href="index.html" class="logo">
                 <img src="assets/Logo/iineGames_white.png" alt="iineGames Logo">
             </a>
+            <!-- Controls Container -->
             <div class="header-controls">
-                <!-- Language Globe -->
-                <div class="lang-selector">
-                    <button id="lang-switch" class="icon-btn" aria-label="Choisir la langue">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="2" y1="12" x2="22" y2="12"></line>
-                            <path
-                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                            </path>
-                        </svg>
-                    </button>
-                    <div id="lang-dropdown" class="lang-dropdown">
-                        <!-- Content will be injected by script -->
-                    </div>
-                </div>
+                <label class="site-language" data-language-picker></label>
+
+                <!-- Hamburger Menu -->
                 <button id="menu-toggle" class="icon-btn" aria-label="Menu">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -363,6 +38,7 @@
         </nav>
     </header>
 
+    <!-- Fullscreen Menu Overlay -->
     <div id="fullscreen-menu" class="fullscreen-menu">
         <button id="menu-close" class="icon-btn close-btn" aria-label="Fermer le menu">
             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
@@ -371,202 +47,85 @@
                 <line x1="6" y1="6" x2="18" y2="18"></line>
             </svg>
         </button>
+
+        <!-- Menu Logo -->
         <div class="menu-logo-container">
             <img src="assets/Logo/Logo Circle_iineGames_white.png" alt="iineGames" class="menu-logo">
         </div>
+
         <nav class="menu-content">
             <a href="index.html" class="menu-link" data-i18n="nav.home">ACCUEIL</a>
-            <a href="index.html#portfolio" class="menu-link" data-i18n="nav.gamesApps">JEUX & APPS</a>
+            <a href="index.html#portfolio" class="menu-link" data-i18n="nav.gamesApps">JEUX &amp; APPS</a>
+            <a href="derush-studio.html" class="menu-link">DÉRUSH STUDIO</a>
             <a href="https://iinestudio.com" target="_blank" class="menu-link" data-i18n="nav.studio">IINESTUDIO</a>
         </nav>
     </div>
 
-    <main>
-        <section class="easytrip-hero">
-            <div class="hero-container">
-                <div class="et-content reveal">
-                    <div class="et-logo-container">
-                        <img src="assets/easyTrip/UI/EasyTrip_logo_line_Color_Wht.png" alt="EasyTrip Logo"
-                            class="et-main-logo">
-                    </div>
-                    <h2 class="et-subtitle" data-i18n="easytrip.slogan">Planifiez, voyagez, partagez !</h2>
-                    <p class="et-tagline" data-i18n="easytrip.tagline">Le compagnon de toutes vos aventures.</p>
-
-                    <!-- Beta Testing Section -->
-                    <div class="beta-section reveal">
-                        <div class="beta-title">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path
-                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
-                                </path>
-                            </svg>
-                            <span data-i18n="easytrip.beta.title">Programme de Test Beta</span>
-                        </div>
-                        <p class="beta-description" data-i18n="easytrip.beta.description">Nous finalisons actuellement
-                            les fonctionnalités sociales. L'intégration Discord n'est pas encore disponible mais arrive
-                            très bientôt !</p>
-                        <div class="beta-steps">
-                            <div class="beta-step-item">
-                                <a href="https://groups.google.com/g/easytrip-beta/" target="_blank" class="beta-link"
-                                    data-i18n="easytrip.beta.step1">1️⃣ Rejoignez le groupe de test (un clic)</a>
-                            </div>
-                            <div class="beta-step-item">
-                                <a href="https://play.google.com/apps/testing/com.iinestudio.easytrip" target="_blank"
-                                    class="beta-link" data-i18n="easytrip.beta.step2">2️⃣ Téléchargez l'app sur le Play
-                                    Store</a>
-                            </div>
-                        </div>
-                        <p class="beta-note" data-i18n="easytrip.beta.important">Important : Gardez l'application
-                            installée pendant au moins 14 jours pour que le test soit validé.</p>
-                    </div>
-
-                    <div class="download-buttons">
-                        <!-- Play Store Button (Official Badge) -->
-                        <a href="https://play.google.com/apps/testing/com.iinestudio.easytrip"
-                            class="btn-google-play-official" target="_blank">
-                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/fr_badge_web_generic.png"
-                                alt="Disponible sur Google Play" class="play-badge">
-                        </a>
-
-                        <!-- Web Version Button -->
-                        <a href="https://easytrip-app-b6d1e.web.app/" class="btn-download btn-web" target="_blank">
-                            <div class="icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="10"></circle>
-                                    <line x1="2" y1="12" x2="22" y2="12"></line>
-                                    <path
-                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                                    </path>
-                                </svg>
-                            </div>
-                            <div class="btn-text">
-                                <span class="btn-label" data-i18n="easytrip.accessWeb">Accéder à la</span>
-                                <span class="btn-main" data-i18n="easytrip.webVersion">Version Web</span>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div class="hero-mockup">
-                        <img src="assets/easyTrip/UI/EasyTrip_Demo_UI_3.webp" alt="EasyTrip App Interface">
-                    </div>
-
-                    <div class="legal-links">
-                        <a href="privacy.html" class="legal-link" target="_blank"
-                            data-i18n="easytrip.privacyPolicy">Privacy Policy</a>
-                        <a href="terms.html" class="legal-link" target="_blank" data-i18n="easytrip.termsOfUse">Terms of
-                            Use</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p data-i18n="footer.rights">&copy; 2026 iineGames. Tous droits réservés.</p>
+  <main>
+    <section class="trip-hero" aria-labelledby="trip-title">
+      <div class="trip-wrap trip-hero-inner">
+        <div class="trip-intro">
+          <img class="trip-wordmark" src="assets/easyTrip/UI/EasyTrip_logo_line_Color_Wht.png" width="692" height="92" alt="EasyTrip">
+          <h1 id="trip-title" data-i18n="easytripPage.title">Préparez la route ensemble.</h1>
+          <p data-i18n="easytripPage.intro">Tracez votre itinéraire, organisez les étapes et partagez le même plan avec ceux qui partent avec vous.</p>
+          <div class="trip-actions">
+            <a class="btn discover-link easytrip-discover" href="https://easytrip-app-b6d1e.web.app/" target="_blank" rel="noopener"><span data-i18n="easytripPage.web">Ouvrir EasyTrip Web</span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+            <a class="trip-text-link" href="#beta"><span data-i18n="easytripPage.android">Tester sur Android</span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          </div>
         </div>
-    </footer>
-
-    <!-- i18next CDN -->
-    <script src="https://unpkg.com/i18next@23.16.8/i18next.min.js"></script>
-    <!-- i18n Configuration -->
-    <script src="i18n.js"></script>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', async () => {
-            // ─── Initialize i18n ───
-            await initI18n();
-
-            const header = document.getElementById('header');
-
-            function translatePage() {
-                document.querySelectorAll('[data-i18n]').forEach(el => {
-                    const key = el.getAttribute('data-i18n');
-                    if (key === 'easytrip.slogan' || key === 'studio.description') {
-                        el.innerHTML = t(key);
-                    } else {
-                        el.textContent = t(key);
-                    }
-                });
-            }
-            translatePage();
-
-            // ─── Language Selector ───
-            const langSwitch = document.getElementById('lang-switch');
-            const langDropdown = document.getElementById('lang-dropdown');
-
-            if (langSwitch && langDropdown) {
-                const renderLangDropdown = () => {
-                    const langs = getSupportedLanguages();
-                    const currentLang = getCurrentLanguage();
-
-                    langDropdown.innerHTML = langs.map(lang => `
-                        <button class="lang-item ${lang.code === currentLang ? 'active' : ''}" data-lang="${lang.code}">
-                            ${lang.label}
-                        </button>
-                    `).join('');
-
-                    langDropdown.querySelectorAll('.lang-item').forEach(btn => {
-                        btn.addEventListener('click', () => {
-                            const newLang = btn.getAttribute('data-lang');
-                            changeLanguage(newLang);
-                            langDropdown.classList.remove('open');
-                        });
-                    });
-                };
-
-                langSwitch.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    renderLangDropdown();
-                    langDropdown.classList.toggle('open');
-                });
-
-                document.addEventListener('click', (e) => {
-                    if (!langDropdown.contains(e.target) && !langSwitch.contains(e.target)) {
-                        langDropdown.classList.remove('open');
-                    }
-                });
-            }
-
-            document.addEventListener('languageChanged', () => translatePage());
-
-            // ─── Menu Logic ───
-            const menuToggle = document.getElementById('menu-toggle');
-            const menuClose = document.getElementById('menu-close');
-            const fullscreenMenu = document.getElementById('fullscreen-menu');
-            const menuLinks = document.querySelectorAll('.menu-link');
-
-            function openMenu() {
-                fullscreenMenu.classList.add('open');
-                document.body.style.overflow = 'hidden';
-            }
-
-            function closeMenu() {
-                fullscreenMenu.classList.remove('open');
-                document.body.style.overflow = '';
-            }
-
-            if (menuToggle) menuToggle.addEventListener('click', openMenu);
-            if (menuClose) menuClose.addEventListener('click', closeMenu);
-            menuLinks.forEach(link => link.addEventListener('click', closeMenu));
-
-            // Header Scroll
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 50) header.classList.add('scrolled');
-                else header.classList.remove('scrolled');
-            });
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) entry.target.classList.add('active');
-                });
-            }, { threshold: 0.1 });
-
-            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-        });
-    </script>
+        <figure class="trip-hero-visual">
+          <img class="trip-phone" src="assets/easyTrip/UI/UI-06.jpg" width="355" height="758" alt="Carte et étapes d’un itinéraire dans EasyTrip." data-i18n-alt="easytripPage.heroAlt">
+        </figure>
+      </div>
+    </section>
+    <div class="trip-wrap trip-story">
+      <section class="trip-chapter">
+        <div class="trip-copy">
+          <span class="trip-label" data-i18n="easytripPage.routeLabel">Itinéraire</span>
+          <h2 data-i18n="easytripPage.routeTitle">De la carte aux étapes.</h2>
+          <p data-i18n="easytripPage.routeCopy">Ajoutez les lieux où vous voulez vous arrêter et placez-les dans le bon ordre. La carte vous donne une vue d’ensemble, et la liste détaille les étapes du trajet.</p>
+        </div>
+        <figure class="trip-scene trip-scene--desert">
+          <img class="trip-phone" src="assets/easyTrip/UI/UI-07.jpg" width="355" height="758" alt="Carte du trajet et liste des étapes dans EasyTrip." data-i18n-alt="easytripPage.routeAlt" loading="lazy">
+        </figure>
+      </section>
+      <section class="trip-chapter">
+        <div class="trip-copy">
+          <span class="trip-label" data-i18n="easytripPage.shareLabel">Partage</span>
+          <h2 data-i18n="easytripPage.shareTitle">Le même plan pour tout le monde.</h2>
+          <p data-i18n="easytripPage.shareCopy">Partagez votre itinéraire avec les personnes qui voyagent avec vous. Chacun peut consulter le trajet et ses étapes avant le départ.</p>
+        </div>
+        <figure class="trip-scene trip-scene--shore">
+          <img class="trip-phone" src="assets/easyTrip/UI/UI-05.jpg" width="355" height="758" alt="Écran de partage d’un voyage EasyTrip." data-i18n-alt="easytripPage.shareAlt" loading="lazy">
+        </figure>
+      </section>
+      <section class="trip-chapter">
+        <div class="trip-copy">
+          <span class="trip-label" data-i18n="easytripPage.tripsLabel">Mes voyages</span>
+          <h2 data-i18n="easytripPage.tripsTitle">Retrouvez vos voyages d’un coup d’œil.</h2>
+          <p data-i18n="easytripPage.tripsCopy">Gardez vos sorties et vos étapes au même endroit. Rouvrez un trajet sur votre téléphone ou dans EasyTrip Web pour reprendre la préparation.</p>
+        </div>
+        <figure class="trip-scene trip-scene--sky">
+          <img class="trip-phone" src="assets/easyTrip/UI/UI-03.jpg" width="355" height="758" alt="Liste de voyages et d'étapes dans EasyTrip." data-i18n-alt="easytripPage.tripsAlt" loading="lazy">
+        </figure>
+      </section>
+    </div>
+    <section class="trip-wrap trip-beta" id="beta" aria-labelledby="beta-title">
+      <h2 id="beta-title" data-i18n="easytripPage.betaTitle">Rejoignez la bêta Android.</h2>
+      <p data-i18n="easytripPage.betaCopy">Rejoignez le groupe de test, puis installez EasyTrip depuis Google Play. Gardez l’application installée pendant au moins 14 jours pour participer au test.</p>
+      <div class="trip-actions">
+        <a class="btn discover-link easytrip-discover" href="https://groups.google.com/g/easytrip-beta/" target="_blank" rel="noopener"><span data-i18n="easytripPage.join">Rejoindre le groupe</span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        <a class="trip-text-link" href="https://play.google.com/apps/testing/com.iinestudio.easytrip" target="_blank" rel="noopener"><span data-i18n="easytripPage.play">Installer la bêta</span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <div class="trip-wrap trip-legal">
+    <a href="privacy.html" data-i18n="easytripPage.privacy">Confidentialité</a>
+    <a href="terms.html" data-i18n="easytripPage.terms">Conditions d’utilisation</a>
+  </div>
+  <footer class="trip-wrap site-product-footer">
+    <a class="studio-mark" href="https://iinestudio.com/" aria-label="iineStudio"></a>
+    <span>© 2026 iineGames / iineStudio</span>
+  </footer>
 </body>
-
 </html>

@@ -1,26 +1,35 @@
-/**
- * i18n.js — Configuration i18next pour iineGames
- * Langue par défaut : français (fr)
- * 
- * Pour ajouter une langue :
- * 1. Ajouter un bloc dans `resources` (ex: en: { translation: { ... } })
- * 2. Ajouter le code langue dans le tableau `supportedLngs`
- * 3. Ajouter le label dans `languageLabels`
- */
-
-const SUPPORTED_LANGUAGES = ['fr', 'en', 'ja'];
-
-const languageLabels = {
-    fr: 'Français',
-    en: 'English',
-    ja: '日本語'
-};
-
+/* Translations for the iineGames presentation and navigation. */
 const resources = {
     fr: {
         translation: {
+            easytripPage: {
+                "title": "Préparez la route ensemble.",
+                "intro": "Tracez votre itinéraire, organisez les étapes et partagez le même plan avec ceux qui partent avec vous.",
+                "web": "Ouvrir EasyTrip Web",
+                "android": "Tester sur Android",
+                "heroAlt": "Carte et étapes d’un itinéraire dans EasyTrip.",
+                "routeLabel": "Itinéraire",
+                "routeTitle": "De la carte aux étapes.",
+                "routeCopy": "Ajoutez les lieux où vous voulez vous arrêter et placez-les dans le bon ordre. La carte vous donne une vue d’ensemble, et la liste détaille les étapes du trajet.",
+                "routeAlt": "Carte du trajet et liste des étapes dans EasyTrip.",
+                "shareLabel": "Partage",
+                "shareTitle": "Le même plan pour tout le monde.",
+                "shareCopy": "Partagez votre itinéraire avec les personnes qui voyagent avec vous. Chacun peut consulter le trajet et ses étapes avant le départ.",
+                "shareAlt": "Écran de partage d’un voyage EasyTrip.",
+                "tripsLabel": "Mes voyages",
+                "tripsTitle": "Retrouvez vos voyages d’un coup d’œil.",
+                "tripsCopy": "Gardez vos sorties et vos étapes au même endroit. Rouvrez un trajet sur votre téléphone ou dans EasyTrip Web pour reprendre la préparation.",
+                "tripsAlt": "Liste de voyages et d'étapes dans EasyTrip.",
+                "betaTitle": "Rejoignez la bêta Android.",
+                "betaCopy": "Rejoignez le groupe de test, puis installez EasyTrip depuis Google Play. Gardez l’application installée pendant au moins 14 jours pour participer au test.",
+                "join": "Rejoindre le groupe",
+                "play": "Installer la bêta",
+                "privacy": "Confidentialité",
+                "terms": "Conditions d’utilisation"
+            },
             // ─── Navigation & Header ───
             nav: {
+                backToEasyTrip: 'Retour à EasyTrip',
                 home: 'ACCUEIL',
                 gamesApps: 'JEUX & APPS',
                 studio: 'IINESTUDIO',
@@ -93,6 +102,11 @@ const resources = {
             },
 
             // ─── Portfolio / Showcase ───
+            derush: {
+                slogan: 'De vos rushs à une séquence prête à monter.',
+                description: 'Sélectionnez les passages à garder, posez vos repères et exportez une séquence éditable dans Adobe Premiere Pro. Vos vidéos restent sur votre ordinateur.',
+                platforms: 'Application pour Mac Apple Silicon'
+            },
             portfolio: {
                 interfacePreview: "Aperçu de l'Interface"
             },
@@ -117,7 +131,33 @@ const resources = {
     },
     en: {
         translation: {
+            easytripPage: {
+                "title": "Plan the road ahead, together.",
+                "intro": "Map your route, organize your stops, and share one plan with everyone coming along.",
+                "web": "Open EasyTrip Web",
+                "android": "Try it on Android",
+                "heroAlt": "An itinerary map and its stops in EasyTrip.",
+                "routeLabel": "Itinerary",
+                "routeTitle": "Turn a route into a plan.",
+                "routeCopy": "Add the places you want to stop and put them in order. See the whole route on the map and check each stop in the itinerary.",
+                "routeAlt": "The route map and list of stops in EasyTrip.",
+                "shareLabel": "Sharing",
+                "shareTitle": "One itinerary for the whole group.",
+                "shareCopy": "Share your itinerary with the people traveling with you. Everyone can check the route and stops before you leave.",
+                "shareAlt": "The trip-sharing screen in EasyTrip.",
+                "tripsLabel": "My trips",
+                "tripsTitle": "Find your trips at a glance.",
+                "tripsCopy": "Keep your trips and their stops in one place. Open a route on your phone or in EasyTrip Web to pick up where you left off.",
+                "tripsAlt": "The trip and stop list in EasyTrip.",
+                "betaTitle": "Join the Android beta.",
+                "betaCopy": "Join the test group, then install EasyTrip from Google Play. Keep the app installed for at least 14 days to take part in the test.",
+                "join": "Join the test group",
+                "play": "Install the beta",
+                "privacy": "Privacy policy",
+                "terms": "Terms of use"
+            },
             nav: {
+                backToEasyTrip: 'Back to EasyTrip',
                 home: 'HOME',
                 gamesApps: 'GAMES & APPS',
                 studio: 'IINESTUDIO',
@@ -170,6 +210,11 @@ const resources = {
                 },
                 playAndroid: 'Coming Soon on Android'
             },
+            derush: {
+                slogan: 'Turn your footage into a sequence ready to edit.',
+                description: 'Pick the takes you want to keep, add markers, and export an editable sequence for Adobe Premiere Pro. Your footage stays on your computer.',
+                platforms: 'App for Mac with Apple silicon'
+            },
             portfolio: {
                 interfacePreview: 'Interface Preview'
             },
@@ -190,7 +235,33 @@ const resources = {
     },
     ja: {
         translation: {
+            easytripPage: {
+                "title": "次の旅を、みんなで計画。",
+                "intro": "ルートを描き、立ち寄り先を整理。旅の計画を、一緒に出かける仲間と共有できます。",
+                "web": "EasyTrip Webを開く",
+                "android": "Android版を試す",
+                "heroAlt": "EasyTripのルートマップと立ち寄り先。",
+                "routeLabel": "旅程",
+                "routeTitle": "地図から旅程へ。",
+                "routeCopy": "立ち寄りたい場所を追加して、順番を決めましょう。地図でルート全体を見渡し、リストで各地点の詳細を確認できます。",
+                "routeAlt": "EasyTripのルートマップと立ち寄り先の一覧。",
+                "shareLabel": "共有",
+                "shareTitle": "みんなで同じ旅程を。",
+                "shareCopy": "旅程を一緒に出かける仲間と共有。出発前に、全員がルートと立ち寄り先を確認できます。",
+                "shareAlt": "EasyTripの旅程共有画面。",
+                "tripsLabel": "マイトリップ",
+                "tripsTitle": "旅の計画がひと目でわかる。",
+                "tripsCopy": "旅と立ち寄り先をまとめて管理。スマートフォンやEasyTrip Webでルートを開き、準備の続きを進められます。",
+                "tripsAlt": "EasyTripの旅と立ち寄り先の一覧。",
+                "betaTitle": "Android版ベータに参加。",
+                "betaCopy": "テストグループに参加し、Google PlayからEasyTripをインストールしてください。テストに参加するには、14日間以上インストールした状態を維持してください。",
+                "join": "テストグループに参加",
+                "play": "ベータ版をインストール",
+                "privacy": "プライバシーポリシー",
+                "terms": "利用規約"
+            },
             nav: {
+                backToEasyTrip: 'EasyTripへ戻る',
                 home: 'ホーム',
                 gamesApps: 'ゲーム＆アプリ',
                 studio: 'IINESTUDIO',
@@ -214,7 +285,7 @@ const resources = {
                     sync: { title: '同期', desc: 'どこからでも旅にアクセス' },
                     social: { title: 'ソーシャル', desc: 'Discordコミュニティで共有' }
                 },
-                learnMore: '発見する',
+                learnMore: '詳しく見る',
                 tagline: 'あらゆる冒険のベストパートナー。',
                 webVersion: 'ウェブ版',
                 accessWeb: '活用する',
@@ -243,6 +314,11 @@ const resources = {
                 },
                 playAndroid: 'Android版 近日公開'
             },
+            derush: {
+                slogan: '撮影素材から、すぐに編集できるシーケンスへ。',
+                description: '使いたいカットを選び、マーカーを追加して、Adobe Premiere Proで編集できるシーケンスを書き出せます。映像素材はお使いのパソコンに保存されたままです。',
+                platforms: 'Appleシリコン搭載のMac向けアプリ'
+            },
             portfolio: {
                 interfacePreview: 'インターフェース・プレビュー',
             },
@@ -262,80 +338,36 @@ const resources = {
         }
     }
 };
+function t(key) {
+    const parts = key.split('.');
+    const lookup = language => parts.reduce(
+        (value, part) => value?.[part],
+        resources[language]?.translation
+    );
+    return lookup(document.documentElement.lang) ?? lookup('en');
+}
 
-// ─── i18next Initialization ───
-let i18nReady;
-
-function initI18n() {
-    return new Promise((resolve, reject) => {
-        // 1. Check for manually saved choice
-        let targetLang = localStorage.getItem('iinegames-lang');
-
-        // 2. If no saved choice, detect browser language
-        if (!targetLang) {
-            const browserLang = navigator.language.split('-')[0]; // get 'fr' from 'fr-FR'
-            if (SUPPORTED_LANGUAGES.includes(browserLang)) {
-                targetLang = browserLang;
-            } else {
-                // 3. Fallback to English (not French) as default for the rest of the world
-                targetLang = 'en';
-            }
+function translatePage() {
+    for (const element of document.querySelectorAll('[data-i18n]')) {
+        const text = t(element.dataset.i18n);
+        if (text !== undefined) element.textContent = text;
+    }
+    for (const element of document.querySelectorAll('[data-i18n-alt]')) {
+        const text = t(element.dataset.i18nAlt);
+        if (text !== undefined) element.alt = text;
+    }
+    for (const element of document.querySelectorAll('[data-i18n-html]')) {
+        const key = element.dataset.i18nHtml;
+        const translated = t(key);
+        if (key === 'hero.title') {
+            const highlight = document.createElement('span');
+            highlight.className = 'highlight';
+            highlight.textContent = t('hero.titleHighlight');
+            element.replaceChildren(translated, document.createElement('br'), highlight);
+        } else if (translated !== undefined) {
+            element.innerHTML = translated;
         }
-
-        i18next.init({
-            lng: targetLang,
-            fallbackLng: 'en',
-            supportedLngs: SUPPORTED_LANGUAGES,
-            resources: resources,
-            interpolation: {
-                escapeValue: false // HTML safe — pas d'échappement nécessaire
-            }
-        }, (err, t) => {
-            if (err) {
-                console.error('i18next init error:', err);
-                reject(err);
-                return;
-            }
-            console.log(`[i18n] Initialized — Language: ${i18next.language}`);
-            resolve(t);
-        });
-    });
+    }
 }
-
-/**
- * Traduit une clé i18n.
- * Usage : t('hero.title') → "Crée avec Passion."
- */
-function t(key, options) {
-    return i18next.t(key, options);
-}
-
-/**
- * Change la langue active et sauvegarde le choix.
- * @param {string} lng — Code langue (ex: 'fr', 'en', 'ja')
- */
-function changeLanguage(lng) {
-    return i18next.changeLanguage(lng).then(() => {
-        localStorage.setItem('iinegames-lang', lng);
-        console.log(`[i18n] Language changed to: ${lng}`);
-        // Déclenche un événement personnalisé pour notifier les composants
-        document.dispatchEvent(new CustomEvent('languageChanged', { detail: { language: lng } }));
-    });
-}
-
-/**
- * Retourne la langue courante.
- */
-function getCurrentLanguage() {
-    return i18next.language;
-}
-
-/**
- * Retourne la liste des langues supportées avec leur label.
- */
-function getSupportedLanguages() {
-    return SUPPORTED_LANGUAGES.map(code => ({
-        code,
-        label: languageLabels[code] || code
-    }));
-}
+document.addEventListener('languageChanged', translatePage);
+translatePage();

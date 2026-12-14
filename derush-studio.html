@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <title>Dérush Studio · iineGames</title>
+  <meta name="description" content="Dérush Studio pour Mac. Sélectionnez et notez vos meilleurs passages, puis exportez votre sélection pour Premiere Pro.">
+  <link rel="icon" href="assets/derush/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/derush/product.css?v=4">
+  <link rel="stylesheet" href="assets/site-chrome.css">
+  <script defer src="assets/site-chrome.js"></script>
+  <script defer src="assets/derush/language.js?v=5"></script>
+  <script defer src="assets/derush/product.js?v=4"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol viewBox="0 0 24 24" id="scissors"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8 8 12 12M8 16 20 4"/></symbol>
+    <symbol viewBox="0 0 24 24" id="arrow"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="down"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="share"><path d="M12 15V3m-5 5 5-5 5 5M4 14v6h16v-6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="star"><path d="m12 2 3.1 6.5 7.1 1-5.1 5 .9 7-6-3.4-6.3 3.4 1.2-7-5.1-5 7.1-1z" fill="currentColor" stroke-width=".6"/></symbol>
+  </svg>
+  <header data-scroll-header>
+    <nav class="wrap">
+      <a href="index.html#derush-studio" class="home"><img src="assets/Logo/iineGames_white.png" alt="iineGames"></a>
+      <label class="site-language" data-language-picker></label>
+      <a class="back-top" href="#top" data-label="backTop" aria-label="Retour en haut">
+        <svg><use href="#arrow"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="product">
+      <div class="intro wrap">
+        <h1 id="product"><span class="app-icon"><svg><use href="#scissors"/></svg></span><span>Dérush <em>Studio</em></span></h1>
+        <p data-t="pitch">Sélectionnez et notez vos meilleurs plans. Retrouvez votre montage dans Premiere Pro.</p>
+        <div class="actions">
+          <a class="tour-link" href="#features"><span data-t="tour">Voir les étapes</span><svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="walk wrap" id="features" aria-label="Dérush Studio">
+      <article class="chapter">
+        <div class="copy">
+          <div class="step"><span>01</span><span data-t="trim">Sélection</span></div>
+          <h2 data-t="cutTitle">Deux touches pour un passage.</h2>
+          <p data-t="cutCopy">Pendant la lecture, appuyez sur Q au début du plan et sur W à la fin. Donnez un nom au passage pour le retrouver dans la liste.</p>
+        </div>
+        <div class="visual trim-visual" aria-hidden="true">
+          <div class="scene"><div class="corners"></div><span class="scene-clock">00:04:05</span></div>
+          <div class="selection"><div class="strip"></div><div class="bounds"><kbd>Q</kbd><kbd>W</kbd></div></div>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="copy">
+          <div class="step"><span>02</span><span data-t="rate">Notation</span></div>
+          <h2 data-t="rateTitle">Vos favoris en un coup d’œil.</h2>
+          <p data-t="rateCopy">Attribuez de 1 à 5 étoiles à chaque passage. La touche 0 efface la note. Déplacez ensuite vos extraits dans l’ordre du montage.</p>
+        </div>
+        <div class="visual rate-visual" aria-hidden="true">
+          <div class="close-up">
+            <div class="photo thumb-1"></div>
+            <div class="star-block"><strong data-t="take2">Sur la crête</strong><span>00:17.0 — 00:26.4</span><div id="lit-stars"></div></div>
+          </div>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="copy">
+          <div class="step"><span>03</span><span data-t="exportStep">Export XML</span></div>
+          <h2 data-t="xmlTitle">La suite dans Premiere Pro.</h2>
+          <p data-t="xmlCopy">Importez le XML dans Premiere Pro pour retrouver vos passages bout à bout, avec leurs noms et leurs notes en marqueurs. Les fichiers originaux restent intacts.</p>
+        </div>
+        <div class="visual xml-visual" aria-hidden="true">
+          <div class="export-name"><svg><use href="#share"/></svg> montage.xml</div>
+          <div class="sequence">
+            <div class="thumb-0"><span>01</span></div><div class="thumb-1"><span>02</span></div><div class="thumb-2"><span>03</span></div>
+          </div>
+          <div class="sequence-label"><span data-t="sequence">Séquence</span><span>00:24.4</span></div>
+        </div>
+      </article>
+      <article class="chapter chapter-ai" id="ai-edit">
+        <div class="copy">
+          <div class="step"><span>04</span><span data-t="aiStep">Montage assisté</span></div>
+          <h2 data-t="aiTitle">Ou créez un prémontage avec l’IA.</h2>
+          <p data-t="aiCopy">Sélectionnez et nommez vos plans favoris. Décrivez l’ouverture, le rythme et la fin que vous imaginez, puis copiez votre plan dans l’assistant IA de votre choix pour obtenir une première séquence.</p>
+          <p data-t="aiFinish">Réimportez sa proposition dans Dérush Studio sur Mac, puis ouvrez le XML dans Premiere Pro. En quelques clics, vous pouvez viser 70 % du montage que vous avez en tête et affiner le rythme et les finitions sur votre timeline.</p>
+        </div>
+        <div class="visual ai-visual" aria-hidden="true">
+          <div class="ai-flow">
+            <div class="ai-brief">
+              <span data-t="aiIntent">Intention de montage</span>
+              <p data-t="aiExample">« Ouvrir sur le lac, accélérer sur la crête, terminer sur le reflet. »</p>
+            </div>
+            <div class="ai-connector"><svg><use href="#down"/></svg></div>
+            <div class="ai-sequence">
+              <div class="ai-sequence-head"><span data-t="aiSequence">Première séquence</span><span class="ai-format">XML</span></div>
+              <div class="sequence">
+                <div class="thumb-0"></div><div class="thumb-1"></div><div class="thumb-2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+    <figure class="workspace-preview wrap">
+      <img src="assets/derush/workspace-preview.webp" width="1800" height="973" loading="lazy"
+           alt="Dérush Studio avec la visionneuse, trois passages notés et leurs sélections sur la timeline."
+           data-alt="workspacePreview">
+    </figure>
+    <section id="faq" class="faq wrap">
+      <h2 data-t="questions">Questions fréquentes</h2>
+      <div>
+        <details><summary data-t="q3">Comment importer le XML dans Premiere Pro ?</summary><p data-t="a3">Dans Dérush Studio, exportez le XML des passages. Dans Premiere Pro, choisissez Fichier → Importer. Si les médias sont hors ligne, utilisez Lier les médias → Localiser et sélectionnez les fichiers d’origine.</p></details>
+        <details><summary data-t="qFolders">Puis-je garder mes dossiers de tournage ?</summary><p data-t="aFolders">Sur Mac, glissez vos dossiers de rushs dans Dérush Studio. Chaque dossier garde son groupe dans la bibliothèque. Vous pouvez le renommer dans l’application et le replier pour retrouver plus vite vos plans. Les miniatures se chargent automatiquement.</p></details>
+        <details><summary data-t="qProjects">Puis-je reprendre mon dérushage plus tard ?</summary><p data-t="aProjects">L’application Mac enregistre automatiquement vos projets sur votre ordinateur. Rouvrez un projet pour retrouver vos passages, leurs notes et leur ordre dans le montage.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-product-footer">
+    <a class="studio-mark" href="https://iinestudio.com/" aria-label="iineStudio"></a>
+    <span>© 2026 iineGames / iineStudio</span>
+  </footer>
+</body>
+</html>

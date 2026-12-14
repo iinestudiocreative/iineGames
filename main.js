@@ -1,7 +1,4 @@
-document.addEventListener('DOMContentLoaded', async () => {
-    // ─── Initialize i18n before anything else ───
-    await initI18n();
-    const header = document.getElementById('header');
+document.addEventListener('DOMContentLoaded', () => {
     const menuToggle = document.getElementById('menu-toggle');
     const menuClose = document.getElementById('menu-close');
     const fullscreenMenu = document.getElementById('fullscreen-menu');
@@ -34,74 +31,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             closeMenu();
         }
     });
-
-    // ─── Language Selector Dropdown ───
-    const langSwitch = document.getElementById('lang-switch');
-    const langDropdown = document.getElementById('lang-dropdown');
-
-    if (langSwitch && langDropdown) {
-        // Build the dropdown items
-        const renderLangDropdown = () => {
-            const langs = getSupportedLanguages();
-            const currentLang = getCurrentLanguage();
-
-            langDropdown.innerHTML = langs.map(lang => `
-                <button class="lang-item ${lang.code === currentLang ? 'active' : ''}" data-lang="${lang.code}">
-                    ${lang.label}
-                </button>
-            `).join('');
-
-            // Add click events to new buttons
-            langDropdown.querySelectorAll('.lang-item').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    const newLang = btn.getAttribute('data-lang');
-                    changeLanguage(newLang);
-                    langDropdown.classList.remove('open');
-                });
-            });
-        };
-
-        langSwitch.addEventListener('click', (e) => {
-            e.stopPropagation();
-            renderLangDropdown();
-            langDropdown.classList.toggle('open');
-        });
-
-        // Close dropdown when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!langDropdown.contains(e.target) && !langSwitch.contains(e.target)) {
-                langDropdown.classList.remove('open');
-            }
-        });
-    }
-
-    // ─── Listen for language changes ───
-    document.addEventListener('languageChanged', async () => {
-        translateStaticElements();
-        // Dynamic re-render disabled to preserve static HTML
-        /*
-        try {
-            const response = await fetch('data.json');
-            const data = await response.json();
-            renderPortfolio(data.apps);
-            renderStudio(data.studio);
-        } catch (error) {
-            console.error('Error reloading data on language change:', error);
-        }
-        */
-    });
-
-    // Header scroll background
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    });
-
-    // ─── Translate static HTML elements ───
-    translateStaticElements();
 
     // ─── Fetch data and render DISABLED ───
     /*
@@ -260,27 +189,4 @@ document.addEventListener('DOMContentLoaded', async () => {
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     }
 
-    /**
-     * Traduit tous les éléments HTML statiques ayant l'attribut data-i18n.
-     * - data-i18n="key" → met à jour textContent
-     * - data-i18n-html="key" → met à jour innerHTML (pour le hero title avec <br>/<span>)
-     */
-    function translateStaticElements() {
-        // Text-only translations
-        document.querySelectorAll('[data-i18n]').forEach(el => {
-            const key = el.getAttribute('data-i18n');
-            el.textContent = t(key);
-        });
-
-        // HTML translations (hero title with <br> and <span>)
-        document.querySelectorAll('[data-i18n-html]').forEach(el => {
-            const key = el.getAttribute('data-i18n-html');
-            // For hero title, reconstruct with highlight span
-            if (key === 'hero.title') {
-                el.innerHTML = `${t('hero.title')} <br><span class="highlight">${t('hero.titleHighlight')}</span>`;
-            } else {
-                el.innerHTML = t(key);
-            }
-        });
-    }
 });

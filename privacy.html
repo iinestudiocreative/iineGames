@@ -12,6 +12,9 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="assets/site-chrome.css">
+    <script defer src="assets/site-chrome.js"></script>
+    <script defer src="i18n.js?v=site-3"></script>
     <style>
         * {
             margin: 0;
@@ -41,6 +44,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 16px;
         }
 
         .back-link {
@@ -172,12 +176,13 @@
                     <line x1="19" y1="12" x2="5" y2="12"></line>
                     <polyline points="12 19 5 12 12 5"></polyline>
                 </svg>
-                Back to EasyTrip
+                <span data-i18n="nav.backToEasyTrip">Back to EasyTrip</span>
             </a>
+            <label class="site-language" data-language-picker></label>
         </div>
     </header>
 
-    <main class="legal-content">
+    <main class="legal-content" lang="en">
         <div class="container">
             <span class="app-name">EasyTrip</span>
             <h1>Privacy Policy</h1>

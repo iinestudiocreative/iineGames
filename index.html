@@ -6,40 +6,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>iineGames | Créateur d'Expériences Mobiles</title>
     <meta name="description"
-        content="Découvrez les créations de iineGames : EasyTrip, Snake360 et les services de iineStudio.">
+        content="Découvrez EasyTrip, Snake360, Dérush Studio et les services de iineStudio.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=11">
+    <link rel="stylesheet" href="style.css?v=site-3">
+    <link rel="stylesheet" href="assets/site-chrome.css">
+    <script defer src="assets/site-chrome.js"></script>
+    <script defer src="i18n.js?v=site-4"></script>
     <link rel="icon" type="image/png" href="assets/Logo/Logo Circle_iineGames_white.png">
 </head>
 
 <body>
-    <header id="header">
+    <header id="header" data-scroll-header>
         <nav>
             <a href="#hero" class="logo">
                 <img src="assets/Logo/iineGames_white.png" alt="iineGames Logo">
             </a>
             <!-- Controls Container -->
             <div class="header-controls">
-                <!-- Language Globe -->
-                <div class="lang-selector">
-                    <button id="lang-switch" class="icon-btn" aria-label="Choisir la langue">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="2" y1="12" x2="22" y2="12"></line>
-                            <path
-                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                            </path>
-                        </svg>
-                    </button>
-                    <div id="lang-dropdown" class="lang-dropdown">
-                        <!-- Content will be injected by main.js -->
-                    </div>
-                </div>
+                <label class="site-language" data-language-picker></label>
 
                 <!-- Hamburger Menu -->
                 <button id="menu-toggle" class="icon-btn" aria-label="Menu">
@@ -72,6 +60,7 @@
         <nav class="menu-content">
             <a href="index.html" class="menu-link" data-i18n="nav.home">ACCUEIL</a>
             <a href="index.html#portfolio" class="menu-link" data-i18n="nav.gamesApps">JEUX &amp; APPS</a>
+            <a href="derush-studio.html" class="menu-link">DÉRUSH STUDIO</a>
             <a href="https://iinestudio.com" target="_blank" class="menu-link" data-i18n="nav.studio">IINESTUDIO</a>
         </nav>
     </div>
@@ -148,7 +137,7 @@
                         </div>
 
                         <div class="cta-buttons">
-                            <a href="easytrip.html" class="btn btn-primary" data-i18n="easytrip.learnMore">Découvrir</a>
+                            <a href="easytrip.html" class="btn discover-link easytrip-discover"><span data-i18n="easytrip.learnMore">Découvrir</span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
                         </div>
                     </div>
                     <div class="game-media reveal">
@@ -186,6 +175,34 @@
                         <div class="art-layer">
                             <img src="assets/Snake360/Demo_UI_2.webp" alt="Snake360 Hero Image">
                         </div>
+                    </div>
+                </div>
+            </section>
+            <section id="derush-studio" class="game-section derush-section" aria-labelledby="derush-title">
+                <div class="container grid-2">
+                    <div class="game-info">
+                        <h2 id="derush-title" class="title-xl">Dérush Studio</h2>
+                        <p class="slogan" data-i18n="derush.slogan">De vos rushs à une séquence prête à monter.</p>
+                        <p class="description" data-i18n="derush.description">Sélectionnez les passages à garder, posez vos
+                            repères et exportez une séquence éditable dans Adobe Premiere Pro. Vos vidéos restent sur
+                            votre ordinateur.</p>
+                        <p class="derush-platforms" data-i18n="derush.platforms">Application pour Mac Apple Silicon</p>
+                        <div class="cta-buttons">
+                            <a class="btn discover-link derush-discover" href="derush-studio.html" lang="en">Discover
+                                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="game-media derush-art" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" width="160" height="160" focusable="false">
+                            <rect width="64" height="64" rx="18" fill="#633db6" />
+                            <g transform="translate(13 13) scale(1.6)" fill="none" stroke="#fff" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="6" cy="6" r="3" />
+                                <circle cx="6" cy="18" r="3" />
+                                <path d="M8.2 8.2 20 20M8.2 15.8 20 4m-8 8 2 2" />
+                            </g>
+                        </svg>
                     </div>
                 </div>
             </section>
@@ -236,10 +253,6 @@
         </div>
     </footer>
 
-    <!-- i18next CDN -->
-    <script src="https://unpkg.com/i18next@23.16.8/i18next.min.js"></script>
-    <!-- i18n Configuration -->
-    <script src="i18n.js"></script>
     <!-- Main App Script -->
     <script src="main.js"></script>
 </body>
