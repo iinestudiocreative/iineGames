@@ -1,9 +1,9 @@
 const lensCopy = {
   backTop: ['Retour en haut', 'Back to top', 'ページ先頭へ'],
   host: [
-    'Plug-in natif pour Adobe Premiere Pro sur Mac Apple Silicon',
-    'Native Adobe Premiere Pro plug-in for Apple Silicon Macs',
-    'Appleシリコン搭載Mac向けAdobe Premiere Proネイティブプラグイン'
+    'Plug-in natif pour Adobe Premiere Pro sur Mac Apple Silicon · Version Windows à venir',
+    'Native Adobe Premiere Pro plug-in for Apple Silicon Macs · Windows version coming soon',
+    'Appleシリコン搭載Mac向けAdobe Premiere Proネイティブプラグイン · Windows版は近日公開予定'
   ],
   intro: [
     'Façonnez chaque reflet et faites réagir le flare à la lumière de votre plan, directement dans Premiere Pro.',

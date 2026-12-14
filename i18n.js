@@ -110,7 +110,7 @@ const resources = {
             lens: {
                 slogan: 'Des reflets optiques animés dans Premiere Pro.',
                 description: 'Choisissez parmi 16 styles, réglez chaque élément séparément et faites réagir le flare à la luminosité de votre plan.',
-                platforms: 'Plug-in natif pour Adobe Premiere Pro sur Mac Apple Silicon',
+                platforms: 'Plug-in natif pour Adobe Premiere Pro sur Mac Apple Silicon · Version Windows à venir',
                 discover: 'Découvrir'
             },
             portfolio: {
@@ -224,7 +224,7 @@ const resources = {
             lens: {
                 slogan: 'Animated lens flares inside Premiere Pro.',
                 description: 'Choose from 16 styles, control each element independently, and make the flare react to the brightness of your footage.',
-                platforms: 'Native Adobe Premiere Pro plug-in for Apple Silicon Macs',
+                platforms: 'Native Adobe Premiere Pro plug-in for Apple Silicon Macs · Windows version coming soon',
                 discover: 'Discover'
             },
             portfolio: {
@@ -334,7 +334,7 @@ const resources = {
             lens: {
                 slogan: 'Premiere Proでレンズフレアをアニメーション。',
                 description: '16種類のスタイルから選び、各要素を個別に調整。映像の明るさに反応するフレアを作れます。',
-                platforms: 'Appleシリコン搭載Mac向けAdobe Premiere Proネイティブプラグイン',
+                platforms: 'Appleシリコン搭載Mac向けAdobe Premiere Proネイティブプラグイン · Windows版は近日公開予定',
                 discover: '詳しく見る'
             },
             portfolio: {
