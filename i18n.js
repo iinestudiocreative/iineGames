@@ -98,7 +98,8 @@ const resources = {
                     customization: 'Progression dynamique : Modes de jeu et niveaux évolutifs',
                     optimized: 'Style unique : Skins et thèmes musicaux'
                 },
-                playAndroid: 'Bientôt sur Android'
+                playAndroid: 'Bientôt sur Android',
+                beta: 'Rejoindre la bêta Android'
             },
 
             // ─── Portfolio / Showcase ───
@@ -214,7 +215,8 @@ const resources = {
                     customization: 'Dynamic progress: Game modes and evolving levels',
                     optimized: 'Unique style: Skins and music themes'
                 },
-                playAndroid: 'Coming Soon on Android'
+                playAndroid: 'Coming Soon on Android',
+                beta: 'Join the Android beta'
             },
             derush: {
                 slogan: 'Turn your footage into a sequence ready to edit.',
@@ -324,7 +326,8 @@ const resources = {
                     customization: 'ダイナミックな進化：モードとレベル',
                     optimized: '唯一無二のスタイル：スキンと楽曲'
                 },
-                playAndroid: 'Android版 近日公開'
+                playAndroid: 'Android版 近日公開',
+                beta: 'Android 版ベータに参加'
             },
             derush: {
                 slogan: '撮影素材から、すぐに編集できるシーケンスへ。',

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Rejoins le groupe Snake360 Beta pour tester le jeu sur Android et partager tes retours avec iineGames.">
+  <meta name="theme-color" content="#0c1012">
+  <title>Snake360 • Bêta fermée Android | iineGames</title>
+  <link rel="icon" href="assets/Logo/Logo%20Circle_iineGames_white.png">
+  <link rel="preload" href="assets/Snake360/beta/VT323-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/Snake360/beta/beta.css?v=3">
+  <script src="assets/Snake360/beta/beta.js?v=3" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path d="M7 5h10c2.5 0 4 3 4.5 6l1 6c.4 3-2.6 4-4.6 2L15 16H9l-3 3c-2 2-5 1-4.5-2L2.5 11C3 8 4.5 5 7 5Z"/><path d="M5.5 10.5h5M8 8v5m7-2h.1m2.4-2h.1"/></symbol>
+      <symbol id="android" viewBox="0 0 24 24"><path d="m5 3 3 5m11-5-3 5M1.5 18h21a10.5 10.5 0 0 0-21 0Z"/><path d="M7.5 13h.1m8.8 0h.1" stroke-width="2.8"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#main" data-t="skip">Aller au contenu</a>
+  <header>
+    <div class="wrap nav">
+      <a href="index.html" class="logo"><img src="assets/Logo/iineGames_white.png" alt="iineGames"></a>
+      <a href="index.html" class="back"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg><span data-t="back">Retour au site</span></a>
+      <nav aria-label="Langue">
+        <a href="?lang=fr" lang="fr" hreflang="fr" aria-label="Français" aria-current="true">FR</a>
+        <a href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+        <a href="?lang=ja" lang="ja" hreflang="ja">日本語</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap intro">
+        <div class="copy">
+          <div class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#android"/></svg><span data-t="label">Bêta fermée Android</span></div>
+          <h1 id="hero-title">Snake<span>360</span></h1>
+          <h2 data-t="head">Deviens bêta-testeur</h2>
+          <p class="lead" id="invitation" data-t="intro">Rejoins le groupe avec le compte Google de ton Play Store. Reviens ici dès l’ouverture du test pour installer Snake360.</p>
+          <div class="actions">
+            <a class="button" id="join-group" href="https://groups.google.com/g/snake360-beta" target="_blank" rel="noopener noreferrer"><span data-t="groupBtn">1. Rejoindre le groupe</span><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <span id="play-access" class="button pending"><svg class="ico" aria-hidden="true"><use href="#lock"/></svg><span data-t="pending">2. Téléchargement à venir</span></span>
+          </div>
+          <p class="status"><svg class="ico" aria-hidden="true"><use href="#check"/></svg><span data-t="status">Les 14 jours de test commencent quand tu confirmes ta participation sur Google Play.</span></p>
+        </div>
+        <div class="scene">
+          <svg class="orbit" viewBox="0 0 580 580" aria-hidden="true">
+            <defs>
+              <path id="ray" d="M290 15V565M15 290H565"/>
+              <g id="set"><use href="#ray" transform="rotate(0 290 290)"/><use href="#ray" transform="rotate(11.25 290 290)"/><use href="#ray" transform="rotate(22.5 290 290)"/><use href="#ray" transform="rotate(33.75 290 290)"/></g>
+              <path id="star" d="M-3-12H3V-5H6V-3H12V3H6V5H3V12H-3V5H-6V3H-12V-3H-6V-5H-3Z"/>
+            </defs>
+            <g fill="none" stroke="currentColor">
+              <g opacity=".22"><use href="#set"/><use href="#set" transform="rotate(45 290 290)"/><circle cx="290" cy="290" r="50"/><circle cx="290" cy="290" r="75"/><circle cx="290" cy="290" r="100"/><circle cx="290" cy="290" r="125"/><circle cx="290" cy="290" r="150"/><circle cx="290" cy="290" r="175"/><circle cx="290" cy="290" r="200"/><circle cx="290" cy="290" r="225"/><circle cx="290" cy="290" r="250"/></g>
+              <g stroke-width="20" stroke-dasharray="25 3">
+                <path d="M50 290a240 240 0 0 1 240-240" stroke="#70efb6" transform="rotate(-18 290 290)"/>
+                <path d="M530 290a240 240 0 0 1-240 240" stroke="#acabff" transform="rotate(-19 290 290)"/>
+              </g>
+              <circle cx="290" cy="290" r="275" opacity=".5"/>
+            </g>
+            <g fill="#a996ff"><use href="#star" x="91" y="76"/><use href="#star" transform="translate(480 168) scale(.65)"/></g>
+            <g fill="#a2ffd5"><use href="#star" x="464" y="514"/><use href="#star" transform="translate(119 417) scale(.7)"/></g>
+            <g fill="#ff9d89"><rect x="434" y="74" width="19" height="19" transform="rotate(33 443 83)"/></g>
+          </svg>
+          <div class="device">
+            <img id="screen" width="1080" height="1920" src="assets/Snake360/beta/game-fr.png" alt="Une partie de Snake360 en mode Facile sur Android" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="retour" class="wrap playtest" tabindex="-1">
+      <div>
+        <h2 data-t="feedback">Déjà testeur ?</h2>
+        <p data-t="explain">Joue plusieurs fois au cours des 14 jours. Les commandes sont-elles intuitives ? Ton record reste-t-il après avoir relancé le jeu ?</p>
+      </div>
+      <a id="feedback" class="button" href="mailto:support@iinestudio.com?subject=Snake360%20Feedback"><span data-t="send">Envoyer un retour</span><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </section>
+    <section class="wrap faq">
+      <h2 data-t="faq">Besoin d’aide ?</h2>
+      <div><details><summary data-t="q2">Comment rejoindre le test ?</summary><p data-t="a2">Dans Google Groups, clique sur « Rejoindre le groupe ». Une fois le test ouvert, utilise le deuxième bouton avec le même compte. Accepte de devenir testeur sur Google Play puis installe le jeu. Si l’accès tarde, réessaie dans quelques heures.</p></details>
+        <details><summary data-t="q3">Je suis déjà en test interne</summary><p data-t="a3">Attends ton accès au test fermé, puis quitte le test interne avant de confirmer le test fermé sur Google Play. Les 14 jours démarrent à cette confirmation.</p></details>
+        <details><summary data-t="q4">Le jeu est déjà installé</summary><p data-t="a4">Choisis « Mettre à jour ». Si seule la désinstallation est proposée, contacte-nous avant de risquer de perdre tes points.</p></details>
+        <details><summary data-t="q5">Mes données et mon départ du test</summary><p><span data-t="a5">Le propriétaire du groupe peut voir ton adresse pour gérer les inscriptions. Tu peux quitter le test sur Google Play et le groupe dans Google Groups à tout moment. Pour toute question, écris à</span> <a class="contact" href="mailto:support@iinestudio.com">support@iinestudio.com</a></p></details></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="index.html" class="logo"><img src="assets/Logo/iineGames_white.png" alt="iineGames"></a>
+      <a href="mailto:support@iinestudio.com">support@iinestudio.com</a>
+    </div>
+  </footer>
+</body>
+</html>
