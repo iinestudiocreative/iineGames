@@ -1,14 +1,7 @@
-// Enable only after the reviewed closed track includes the corrected build
-// and Google Play grants access to snake360-beta@googlegroups.com.
-const closedTestOpen = false;
-const enrollmentUrl = 'https://play.google.com/apps/testing/com.iinegame.snake360';
-
 // The French copy lives in the HTML so the invitation also works without scripts.
 const messages = {
   "fr": {
     "feedbackBody": "Mon avis sur Snake360\n\nCe que j’ai essayé\n\nCe qui m’a plu ou gêné\n\nEn cas de bug, comment le reproduire",
-    "groupLead": "Rejoins le groupe avec ton compte Play Store. Reviens ici, puis confirme ta participation sur Google Play pour installer le jeu.",
-    "groupPlay": "2. Télécharger sur Google Play",
     "inviteBody": "Bonjour, je souhaite tester Snake360 sur Android. Pouvez-vous m’inviter avec cette adresse Google Play ? Merci !"
   },
   "en": {
@@ -19,14 +12,14 @@ const messages = {
     "language": "Language",
     "label": "Android closed beta",
     "head": "Join the playtest",
-    "intro": "Join the group with your Play Store account. Come back here when the test opens to install Snake360.",
-    "status": "Your 14 days of testing start when you join the test on Google Play.",
+    "intro": "Join the group with your Play Store account. Return here, then join the test on Google Play to install the game.",
+    "status": "“App not available”? Check that you’re using the same account and try again once Google opens the test.",
     "shot": "Snake360 in Easy mode on Android",
     "feedback": "Already testing?",
     "send": "Send feedback",
     "faq": "Need help?",
     "q2": "How do I join the test?",
-    "a2": "Choose “Join group” in Google Groups. Once the test opens, use the second button with the same account. Join the test on Google Play, then install the game. If access is delayed, try again in a few hours.",
+    "a2": "Choose “Join group” in Google Groups and confirm. Return here and open Google Play with the same account. Once the test is available, choose “Become a tester” and download the game. Your 14 days start when you join on Google Play.",
     "q3": "I’m already in the internal test",
     "a3": "Once you have closed test access, leave the internal test before joining the closed test on Google Play. Your 14 days start when you join the closed test.",
     "q4": "The game is already installed",
@@ -35,10 +28,8 @@ const messages = {
     "a5": "The group owner can see your email to manage sign-ups. You can leave the test on Google Play and the group in Google Groups at any time. For questions, email",
     "feedbackBody": "My Snake360 feedback\n\nWhat I tried\n\nWhat worked well or felt confusing\n\nSteps to reproduce any issue",
     "explain": "Play a few times over the 14 days. Do the controls feel natural? Is your high score still there when you reopen the game?",
-    "groupLead": "Join the group with your Play Store account. Come back here and opt in on Google Play to install the game.",
     "groupBtn": "1. Join the group",
-    "groupPlay": "2. Get it on Google Play",
-    "pending": "2. Download coming soon",
+    "groupPlay": "2. Open Google Play",
     "inviteHelp": "Can’t join the group?",
     "inviteEmail": "Request an invite by email",
     "inviteBody": "Hello, I’d like to test Snake360 on Android. Could you invite this Google Play address? Thank you!"
@@ -51,14 +42,14 @@ const messages = {
     "language": "言語",
     "label": "Android クローズドテスト",
     "head": "テスター募集中",
-    "intro": "Play ストアのアカウントでグループに参加してください。テスト開始後、このページから Snake360 をインストールできます。",
-    "status": "Google Play でテストに参加した日から14日間が始まります。",
+    "intro": "Play ストアと同じアカウントでグループに参加してください。このページに戻り、Google Play でテストに登録してゲームをインストールします。",
+    "status": "「アプリを利用できません」と表示される場合は、同じアカウントかを確認し、Google の審査完了後にもう一度お試しください。",
     "shot": "Android 版 Snake360 のイージーモード（英語画面）",
     "feedback": "参加中の方へ",
     "send": "感想を送る",
     "faq": "ヘルプ",
     "q2": "テストに参加するには？",
-    "a2": "Google グループで「グループに参加」を選択します。テスト開始後、同じアカウントで2つ目のボタンから Google Play のテストに参加し、インストールしてください。反映には数時間かかることがあります。",
+    "a2": "Google グループで「グループに参加」を選んで確定します。このページに戻り、同じアカウントで Google Play を開きます。テスト開始後に「テスターになる」を選び、ゲームをダウンロードします。14日間のテスト期間は Google Play での参加登録から始まります。",
     "q3": "すでに内部テストに参加しています",
     "a3": "クローズドテストの参加資格を得てから内部テストを退出してください。Google Play でクローズドテストに参加した日から14日間です。",
     "q4": "ゲームはインストール済みです",
@@ -67,10 +58,8 @@ const messages = {
     "a5": "グループのオーナーは参加管理のためにメールアドレスを確認できます。Google Play のテスト、Google グループからはいつでも退出できます。お問い合わせ先",
     "feedbackBody": "Snake360 の感想\n\n試したこと\n\n良かった点、迷った点\n\n不具合があれば再現手順",
     "explain": "14日間に何度かプレイしてください。操作はわかりやすいですか？再起動後も記録は残っていますか？",
-    "groupLead": "Play ストアのアカウントでグループに参加してください。このページに戻り、Google Play でテストに登録してゲームをインストールします。",
     "groupBtn": "1. グループに参加",
-    "groupPlay": "2. Google Play で入手",
-    "pending": "2. ダウンロード準備中",
+    "groupPlay": "2. Google Play を開く",
     "inviteHelp": "グループに参加できませんか？",
     "inviteEmail": "メールで招待を依頼",
     "inviteBody": "Android 版 Snake360 のテストへの参加を希望します。この Google Play のアドレスに招待をお願いします。"
@@ -109,13 +98,3 @@ requestInvite.href += '&body=' + encodeURIComponent(copy.inviteBody);
 
 const feedback = document.getElementById('feedback');
 feedback.href += '&body=' + encodeURIComponent(copy.feedbackBody.replaceAll('\n', '\r\n'));
-
-if (closedTestOpen) {
-  const play = document.createElement('a');
-  play.href = enrollmentUrl;
-  play.id = 'play-access';
-  play.className = 'button secondary';
-  play.textContent = copy.groupPlay;
-  document.getElementById('play-access').replaceWith(play);
-  document.querySelector('.lead').textContent = copy.groupLead;
-}
