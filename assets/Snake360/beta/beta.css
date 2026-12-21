@@ -106,3 +106,6 @@ footer .logo{width:138px}
  .scene{margin-top:18px}.faq summary{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.invite-help{font-size:14px;margin-top:15px;line-height:1.65;text-wrap:balance}
+.invite-help .contact{font-weight:600}

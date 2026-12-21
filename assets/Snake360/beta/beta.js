@@ -8,7 +8,8 @@ const messages = {
   "fr": {
     "feedbackBody": "Mon avis sur Snake360\n\nCe que j’ai essayé\n\nCe qui m’a plu ou gêné\n\nEn cas de bug, comment le reproduire",
     "groupLead": "Rejoins le groupe avec ton compte Play Store. Reviens ici, puis confirme ta participation sur Google Play pour installer le jeu.",
-    "groupPlay": "2. Télécharger sur Google Play"
+    "groupPlay": "2. Télécharger sur Google Play",
+    "inviteBody": "Bonjour, je souhaite tester Snake360 sur Android. Pouvez-vous m’inviter avec cette adresse Google Play ? Merci !"
   },
   "en": {
     "title": "Snake360 • Android closed beta | iineGames",
@@ -37,7 +38,10 @@ const messages = {
     "groupLead": "Join the group with your Play Store account. Come back here and opt in on Google Play to install the game.",
     "groupBtn": "1. Join the group",
     "groupPlay": "2. Get it on Google Play",
-    "pending": "2. Download coming soon"
+    "pending": "2. Download coming soon",
+    "inviteHelp": "Can’t join the group?",
+    "inviteEmail": "Request an invite by email",
+    "inviteBody": "Hello, I’d like to test Snake360 on Android. Could you invite this Google Play address? Thank you!"
   },
   "ja": {
     "title": "Snake360 • Android クローズドテスト | iineGames",
@@ -66,7 +70,10 @@ const messages = {
     "groupLead": "Play ストアのアカウントでグループに参加してください。このページに戻り、Google Play でテストに登録してゲームをインストールします。",
     "groupBtn": "1. グループに参加",
     "groupPlay": "2. Google Play で入手",
-    "pending": "2. ダウンロード準備中"
+    "pending": "2. ダウンロード準備中",
+    "inviteHelp": "グループに参加できませんか？",
+    "inviteEmail": "メールで招待を依頼",
+    "inviteBody": "Android 版 Snake360 のテストへの参加を希望します。この Google Play のアドレスに招待をお願いします。"
   }
 };
 
@@ -96,6 +103,9 @@ if (lang !== 'fr') {
   screen.alt = copy.shot;
   screen.src = 'assets/Snake360/beta/game-en.png';
 }
+
+const requestInvite = document.getElementById('request-invite');
+requestInvite.href += '&body=' + encodeURIComponent(copy.inviteBody);
 
 const feedback = document.getElementById('feedback');
 feedback.href += '&body=' + encodeURIComponent(copy.feedbackBody.replaceAll('\n', '\r\n'));
