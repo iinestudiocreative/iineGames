@@ -1,4 +1,4 @@
-// The French copy lives in the HTML so the invitation also works without scripts.
+// Keep the French content and both registration links usable without scripts.
 const messages = {
   "fr": {
     "feedbackBody": "Mon avis sur Snake360\n\nCe que j’ai essayé\n\nCe qui m’a plu ou gêné\n\nEn cas de bug, comment le reproduire",
@@ -9,19 +9,17 @@ const messages = {
     "desc": "Join Snake360 Beta to test the game on Android and send your feedback to iineGames.",
     "back": "Back to site",
     "skip": "Skip to content",
-    "language": "Language",
-    "label": "Android closed beta",
-    "head": "Join the playtest",
-    "intro": "Join the group with your Play Store account. Return here, then join the test on Google Play to install the game.",
-    "status": "“App not available”? Check that you’re using the same account and try again once Google opens the test.",
-    "shot": "Snake360 in Easy mode on Android",
+    "head": "Join the Android beta",
+    "intro": "Use the same Google account for both steps.",
+    "status": "Check that you joined the group with the same account you use in the Play Store. If you just joined, try again a little later.",
+    "shot": "Snake360 on two phones in dark and light themes",
     "feedback": "Already testing?",
     "send": "Send feedback",
     "faq": "Need help?",
     "q2": "How do I join the test?",
-    "a2": "Choose “Join group” in Google Groups and confirm. Return here and open Google Play with the same account. Once the test is available, choose “Become a tester” and download the game. Your 14 days start when you join on Google Play.",
+    "a2": "Choose “Join group” in Google Groups and confirm. Return here and open Google Play with the same account. Select “Become a tester” and download the game. Your 14 days start when you join on Google Play.",
     "q3": "I’m already in the internal test",
-    "a3": "Once you have closed test access, leave the internal test before joining the closed test on Google Play. Your 14 days start when you join the closed test.",
+    "a3": "To switch to the closed test, join the group and leave the internal test on Google Play. Then use the second button to join the closed test.",
     "q4": "The game is already installed",
     "a4": "Choose Update. If you can only uninstall, contact us first to avoid losing your points.",
     "q5": "My data and leaving the test",
@@ -32,26 +30,27 @@ const messages = {
     "groupPlay": "2. Open Google Play",
     "inviteHelp": "Can’t join the group?",
     "inviteEmail": "Request an invite by email",
-    "inviteBody": "Hello, I’d like to test Snake360 on Android. Could you invite this Google Play address? Thank you!"
+    "inviteBody": "Hello, I’d like to test Snake360 on Android. Could you invite this Google Play address? Thank you!",
+    "stepGroup": "Join the Snake360 Beta group, then return here.",
+    "stepPlay": "Join the test on Google Play and install the game.",
+    "accessQuestion": "Google Play says “App not available”"
   },
   "ja": {
     "title": "Snake360 • Android クローズドテスト | iineGames",
     "desc": "Snake360 Beta に参加して Android 版を試し、感想を iineGames にお送りください。",
     "back": "ホームへ",
     "skip": "本文へ移動",
-    "language": "言語",
-    "label": "Android クローズドテスト",
-    "head": "テスター募集中",
-    "intro": "Play ストアと同じアカウントでグループに参加してください。このページに戻り、Google Play でテストに登録してゲームをインストールします。",
-    "status": "「アプリを利用できません」と表示される場合は、同じアカウントかを確認し、Google の審査完了後にもう一度お試しください。",
-    "shot": "Android 版 Snake360 のイージーモード（英語画面）",
+    "head": "Android 版ベータテストに参加",
+    "intro": "どちらの手順でも同じ Google アカウントを使用してください。",
+    "status": "グループに参加したアカウントと Play ストアのアカウントが同じか確認してください。参加したばかりの場合は、少し待ってからもう一度お試しください。",
+    "shot": "2台のスマートフォンに表示された Snake360 のダークテーマとライトテーマ",
     "feedback": "参加中の方へ",
     "send": "感想を送る",
     "faq": "ヘルプ",
     "q2": "テストに参加するには？",
-    "a2": "Google グループで「グループに参加」を選んで確定します。このページに戻り、同じアカウントで Google Play を開きます。テスト開始後に「テスターになる」を選び、ゲームをダウンロードします。14日間のテスト期間は Google Play での参加登録から始まります。",
+    "a2": "Google グループで「グループに参加」を選んで確定します。このページに戻り、同じアカウントで Google Play を開きます。「テスターになる」を選び、ゲームをダウンロードします。14日間のテスト期間は Google Play での参加登録から始まります。",
     "q3": "すでに内部テストに参加しています",
-    "a3": "クローズドテストの参加資格を得てから内部テストを退出してください。Google Play でクローズドテストに参加した日から14日間です。",
+    "a3": "クローズドテストに移るには、グループに参加してから Google Play で内部テストを退出します。その後、2つ目のボタンからクローズドテストに登録してください。",
     "q4": "ゲームはインストール済みです",
     "a4": "「更新」を選びます。削除しかできない場合はポイントを失わないよう、先にご連絡ください。",
     "q5": "個人情報とテストの退出",
@@ -62,39 +61,42 @@ const messages = {
     "groupPlay": "2. Google Play を開く",
     "inviteHelp": "グループに参加できませんか？",
     "inviteEmail": "メールで招待を依頼",
-    "inviteBody": "Android 版 Snake360 のテストへの参加を希望します。この Google Play のアドレスに招待をお願いします。"
+    "inviteBody": "Android 版 Snake360 のテストへの参加を希望します。この Google Play のアドレスに招待をお願いします。",
+    "stepGroup": "Snake360 Beta グループに参加し、このページに戻ります。",
+    "stepPlay": "Google Play でテストに登録し、ゲームをインストールします。",
+    "accessQuestion": "Google Play に「アプリを利用できません」と表示される場合"
   }
 };
 
-const available = code => Object.hasOwn(messages, code);
-const requested = new URLSearchParams(location.search).get('lang');
-let saved;
-try {
-  if (available(requested)) localStorage.setItem('iinegames-lang', requested);
-  saved = localStorage.getItem('iinegames-lang');
-} catch { /* The page is usable without storage. */ }
-const lang = [requested, saved, navigator.language.split('-')[0], 'en'].find(available);
-const copy = messages[lang];
-document.documentElement.lang = lang;
-document.querySelectorAll('nav [hreflang]').forEach(item => {
-  if (item.hreflang === lang) item.setAttribute('aria-current', 'true');
-  else item.removeAttribute('aria-current');
-  item.addEventListener('click', () => { item.href = '?lang=' + item.hreflang + location.hash; });
+const strings = [...document.querySelectorAll('[data-t]')];
+const description = document.querySelector('meta[name="description"]');
+const phones = document.getElementById('screen');
+const invite = document.getElementById('request-invite');
+const feedback = document.getElementById('feedback');
+const inviteUrl = invite.href;
+const feedbackUrl = feedback.href;
+
+Object.assign(messages.fr, {
+  title: document.title,
+  desc: description.content,
+  shot: phones.alt,
+  ...Object.fromEntries(strings.map(node => [node.dataset.t, node.textContent]))
 });
-if (lang !== 'fr') {
-  document.querySelectorAll('[data-t]').forEach(node => {
-    node.textContent = copy[node.dataset.t];
-  });
+
+function renderLanguage() {
+  const copy = messages[document.documentElement.lang] || messages.fr;
+  strings.forEach(node => { node.textContent = copy[node.dataset.t]; });
   document.title = copy.title;
-  document.querySelector('meta[name=description]').content = copy.desc;
-  document.querySelector('nav').setAttribute('aria-label', copy.language);
-  const screen = document.getElementById('screen');
-  screen.alt = copy.shot;
-  screen.src = 'assets/Snake360/beta/game-en.png';
+  description.content = copy.desc;
+  phones.alt = copy.shot;
+  invite.href = inviteUrl + '&body=' + encodeURIComponent(copy.inviteBody);
+  feedback.href = feedbackUrl + '&body=' + encodeURIComponent(copy.feedbackBody.replaceAll('\n', '\r\n'));
 }
 
-const requestInvite = document.getElementById('request-invite');
-requestInvite.href += '&body=' + encodeURIComponent(copy.inviteBody);
-
-const feedback = document.getElementById('feedback');
-feedback.href += '&body=' + encodeURIComponent(copy.feedbackBody.replaceAll('\n', '\r\n'));
+// Remember the language of a direct invitation when returning to the homepage.
+const requested = new URLSearchParams(location.search).get('lang');
+if (Object.hasOwn(messages, requested)) {
+  try { localStorage.setItem('iinegames-lang', requested); } catch { /* Storage is optional. */ }
+}
+document.addEventListener('languageChanged', renderLanguage);
+renderLanguage();
