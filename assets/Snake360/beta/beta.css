@@ -44,7 +44,15 @@ header { background: #0a0a0b99; padding: 10px 0; backdrop-filter: blur(20px); }
     font-size: 15px;
     line-height: 1.55;
 }
-.beta-hero .bullet-list { margin-bottom: 28px; }
+.beta-hero .bullet-list { margin-bottom: 18px; }
+.beta-invite {
+    color: #a5f3cf;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+    text-wrap: balance;
+}
+.beta-invite strong { display: block; font-weight: 600; }
 .beta-hero .bullet-list li { margin-bottom: 10px; padding-left: 22px; }
 .beta-hero .bullet-list li::before { color: #ca78ff; }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
@@ -116,7 +124,8 @@ details p { padding: 0 12px 22px 0; overflow-wrap: anywhere; }
     .beta-hero .container { padding-inline: 22px; gap: 18px; }
     .beta-hero .game-info { max-width: 500px; margin: 0 auto; }
     .beta-hero .description { padding-inline: 0; text-wrap: balance; }
-    .beta-hero .bullet-list { margin-bottom: 16px; }
+    .beta-hero .bullet-list { margin-bottom: 10px; }
+    .beta-invite { margin-bottom: 16px; }
     .beta-hero .art-layer { width: min(72vw, 340px); }
     .wrap { width: 88%; }
     .playtest, .faq { padding-block: 34px; gap: 20px; }
@@ -130,7 +139,7 @@ details p { padding: 0 12px 22px 0; overflow-wrap: anywhere; }
     .beta-hero { padding-top: 80px; }
     .beta-hero .title-xl { font-size: 38px; margin-bottom: 4px; }
     .beta-hero .slogan { margin-bottom: 6px; }
-    .beta-hero .description, .beta-hero .bullet-list li { font-size: 14px; }
+    .beta-hero .description, .beta-hero .bullet-list li, .beta-invite { font-size: 14px; }
     .beta-hero .bullet-list { max-width: 320px; }
     .beta-hero .bullet-list li { padding-left: 19px; margin-bottom: 7px; text-wrap: pretty; }
     .actions { flex-direction: column; gap: 10px; }
