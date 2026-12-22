@@ -201,7 +201,7 @@
         <div class="container">
             <span class="app-name">Snake360</span>
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last updated on December 17, 2026</p>
+            <p class="last-updated">Last updated on December 23, 2026</p>
 
             <p><strong>iineGames / iineStudio</strong> provides Snake360. This policy explains how we handle
                 your information in the free Android game and when you contact us about it.</p>
@@ -227,13 +227,10 @@
                 These balances are separate from the points you earn on your device.</p>
 
             <h2>3. Posting a score</h2>
-            <p><strong>Posting is optional.</strong> When you post, we store your chosen nickname, score,
-                game mode and submission time in Cloud Firestore. Anyone who views the leaderboard can
-                see your nickname and score for that mode. Choose a nickname that does not reveal your
-                real name, email address or other personal details.</p>
-            <p>We check that you are signed in before accepting a score. The leaderboard entry itself
-                contains neither your email address nor your account identifier.</p>
-
+            <p><strong>Posting is optional.</strong> You can skip posting and keep your score on your phone. Anyone viewing the leaderboard can see published scores by mode. Versions 15 and 16 display automatic aliases. Build 17 also shows earlier results under automatic aliases. Older names and posting times may still be accessible through earlier versions or the original public database. Contact support to request removal.</p>
+            <p>From build 17, you can post with an automatic alias or accept the nickname rules and propose a public nickname. Do not include personal information. Our filter and OpenAI check eligible nicknames before publication. If a name is rejected or the AI check is unavailable, the score uses its automatic alias. If the server cannot be reached, scores stay local.</p>
+            <p>For each new submission we store the score, mode, time and a private link to a pseudonymous account identifier. For custom names we also record rule acceptance, moderation decisions and approved names. Your email address and sign-in identifier are never shown in the leaderboard. The server uses a sign-in token to confirm membership and enforce posting limits.</p>
+            <p>Use the menu beside a nickname to report both the name and player or hide that player's custom entries on your device. Your block list stays on this device. Reports identify the score and player, time and review status. A report may trigger an automated recheck and manual review. We can remove names or suspend posting.</p>
             <h2>4. Who receives your information</h2>
             <table>
                 <thead>
@@ -242,7 +239,7 @@
                 <tbody>
                     <tr>
                         <td>Other players</td>
-                        <td>Guests and members can view the scores you choose to publish.</td>
+                        <td>Guests and members can view published scores, modes, aliases and approved nicknames. A random player code links approved names so players can block them.</td>
                     </tr>
                     <tr>
                         <td>Google Firebase</td>
@@ -251,7 +248,9 @@
                             also uses device and browser information to help prevent abuse.</td>
                     </tr>
                     <tr>
-                        <td>Google Play</td>
+                        <td>Google Apps Script</td><td>Processes leaderboard requests, sign-in tokens for posting, scores, nicknames and reports. It checks your session with Firebase and manages the separate Snake360 leaderboard.</td></tr>
+                    <tr><td>OpenAI</td><td>Checks proposed or reported nicknames for harmful content. We send the nickname alone, without your score, account identifier or email.</td></tr>
+                    <tr><td>Google Play</td>
                         <td>When Snake360 checks for an <a href="https://developer.android.com/guide/playcore/in-app-updates">app update</a>,
                             Google Play uses device details, the app version and the list of installed game modules
                             and asset packs to check availability and download size.</td>
@@ -276,7 +275,7 @@
                     Firebase may take up to 180 days to remove other authentication records from its
                     active systems and backups. This period applies only to Firebase Authentication.</li>
                 <li><strong>Published scores.</strong> Scores have no automatic expiry. They remain on the
-                    leaderboard until removed. You can request removal of a score separately or as part of
+                    leaderboard until removed. Private score links, moderation records and reports have no automatic expiry. You can request their deletion or appeal a moderation decision by contacting support. We may retain records needed to investigate abuse. You can request removal of a score separately or as part of
                     account deletion.</li>
                 <li><strong>Support emails.</strong> Messages remain in our support mailbox until deleted
                     separately. You can ask us to remove previous correspondence when you contact us.</li>
