@@ -201,7 +201,7 @@
         <div class="container">
             <span class="app-name">Snake360</span>
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last updated on December 23, 2026</p>
+            <p class="last-updated">Last updated on December 24, 2026</p>
 
             <p><strong>iineGames / iineStudio</strong> provides Snake360. This policy explains how we handle
                 your information in the free Android game and when you contact us about it.</p>
@@ -210,11 +210,13 @@
                 The game has no ads or in-app purchases.</p>
 
             <h2>1. Playing on your device</h2>
-            <p>Snake360 saves your best score, total points, unlocked levels and preferences on your device.
+            <p>Snake360 saves your overall and per-mode best scores, total XP, unlocked levels and preferences on your device.
                 These include your language, appearance, music and sound settings. The game also remembers
                 when you postpone an update or dismiss certain invitations.</p>
             <p>Your game progress stays on this device. Signing in on another phone will not transfer it.
                 Clearing Snake360’s storage in Android settings erases your local progress and preferences.</p>
+
+            <p><strong>Optional game statistics.</strong> Starting with Android build 23, this is off by default. In Settings you can help iineGames improve difficulty and controls even as a guest or without posting scores. If enabled, we send daily totals to Google Apps Script over HTTPS, using a random installation ID to estimate returning players. Totals include sessions, time in play, modes and switches, restarts, pauses, quits, results, food and time to first food, loss areas and causes, and counts of direction corrections by half of the board. No account, contact details, individual inputs or paths are included. Google processes network information to deliver requests. We keep summaries for 30 days under a pseudonymous key, separate from the leaderboard, and queue up to seven days locally. Disabling statistics stops sharing and clears the local ID and queue. Previously received summaries expire automatically. Your choice does not affect play, points or ranking.</p>
 
             <h2>2. Your iineGames account</h2>
             <p>You can register with an email address and password or sign in with Google.
@@ -228,7 +230,7 @@
 
             <h2>3. Posting a score</h2>
             <p><strong>Local play.</strong> During play, Snake360 checks for USB data connections, active external displays and, on supported versions of Android, screen sharing or recording. These checks stay on your device. You can still take screenshots.</p>
-            <p><strong>Fair play.</strong> During play, recent moves, item positions on the game board, effects, captures and pauses are held in memory. If you choose to post, Snake360 can send this round’s timing and gameplay to our Google Apps Script service to check the pace and score. Other players never see this information. The nickname moderator does not receive gameplay. A private summary may include up to 24 steps with in-game cells, effects, points and timing for review, kept with the score record until deletion. We do not retain the full trace separately. Only verified scores are published. If timing or game events cannot be confirmed, your points stay on your device and a private check summary may be retained. This does not result in an automatic ban. Skip posting to keep the round on your device.</p>
+            <p><strong>Fair play.</strong> During play, recent moves, item positions on the game board, effects, captures and pauses are held in memory. If you choose to post, Snake360 can send this round’s timing and gameplay to our Google Apps Script service to check the pace and score. Other players never see this information. The nickname moderator does not receive gameplay. A private summary may include up to 24 steps with in-game cells, effects, points and timing for review, kept with the score record until deletion. We do not retain the full trace separately. Only verified scores are published. If timing or game events cannot be confirmed, your points stay on your device and a private check summary may be retained. This does not result in an automatic ban. Skip posting to keep the fair play trace on your device.</p>
             <p><strong>Posting is optional.</strong> You can skip posting and keep your score on your phone. Anyone viewing the leaderboard can see published scores by mode. Versions 15 and 16 display automatic aliases. Build 17 also shows earlier results under automatic aliases. Older names and posting times may still be accessible through earlier versions or the original public database. Contact support to request removal.</p>
             <p>From build 17, you can post with an automatic alias or accept the nickname rules and propose a public nickname. Do not include personal information. Our filter and OpenAI check eligible nicknames before publication. If a name is rejected or the AI check is unavailable, the score uses its automatic alias. If the server cannot be reached, scores stay local.</p>
             <p>For each new submission we store the score, mode, time and a private link to a pseudonymous account identifier. For custom names we also record rule acceptance, moderation decisions and approved names. Your email address and sign-in identifier are never shown in the leaderboard. The server uses a sign-in token to confirm membership and enforce posting limits.</p>
@@ -250,7 +252,7 @@
                             also uses device and browser information to help prevent abuse.</td>
                     </tr>
                     <tr>
-                        <td>Google Apps Script</td><td>Processes leaderboard requests, sign-in tokens for posting, scores, nicknames and reports. It checks your session with Firebase and manages the separate Snake360 leaderboard.</td></tr>
+                        <td>Google Apps Script</td><td>Processes leaderboard requests, sign-in tokens for posting, scores, nicknames and reports. For score submissions, it checks your session with Firebase and manages the separate Snake360 leaderboard. It also stores optional game statistics separately, without a sign-in token.</td></tr>
                     <tr><td>OpenAI</td><td>Checks proposed or reported nicknames for harmful content. We send the nickname alone, without your score, account identifier or email.</td></tr>
                     <tr><td>Google Play</td>
                         <td>When Snake360 checks for an <a href="https://developer.android.com/guide/playcore/in-app-updates">app update</a>,
