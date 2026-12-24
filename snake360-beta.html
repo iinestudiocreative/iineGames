@@ -12,9 +12,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;family=Inter:wght@300;400;600&amp;display=swap">
   <link rel="stylesheet" href="style.css?v=site-6">
   <link rel="stylesheet" href="assets/site-chrome.css">
-  <link rel="stylesheet" href="assets/Snake360/beta/beta.css?v=7">
+  <link rel="stylesheet" href="assets/Snake360/beta/beta.css?v=8">
   <script defer src="assets/site-chrome.js"></script>
-  <script defer src="assets/Snake360/beta/beta.js?v=7"></script>
+  <script defer src="assets/Snake360/beta/beta.js?v=8"></script>
 </head>
 <body>
   <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -49,8 +49,9 @@
           </p>
           <div class="actions cta-buttons">
             <a class="btn btn-secondary" id="join-group" href="https://groups.google.com/g/snake360-beta/about" target="_blank" rel="noopener noreferrer" data-t="groupBtn">1. Rejoindre le groupe</a>
-            <a class="btn play-link" id="play-access" href="https://play.google.com/apps/testing/com.iinegame.snake360" data-t="groupPlay">2. Ouvrir Google Play</a>
+            <a class="btn play-link" id="play-access" aria-describedby="install-help" href="https://play.google.com/apps/testing/com.iinegame.snake360" data-t="groupPlay">2. Ouvrir Google Play</a>
           </div>
+          <p id="install-help" class="install-help"><strong data-t="installQuestion">Jeu introuvable après l’inscription ?</strong> <span data-t="installRetry">Réessaie à l’étape 2 dans 10 minutes avec le même compte Google.</span></p>
           <p class="invite-help"><span data-t="inviteHelp">Groupe inaccessible ?</span> <a class="contact" id="request-invite" href="mailto:support@iinestudio.com?subject=Snake360%20Beta" data-t="inviteEmail">Demande une invitation par e-mail</a></p>
         </div>
         <div class="game-media">
@@ -71,7 +72,7 @@
       <h2 data-t="faq">Besoin d’aide ?</h2>
       <div>
         <details><summary data-t="q2">Comment rejoindre le test ?</summary><p data-t="a2">Dans Google Groups, confirme ton inscription avec « Rejoindre le groupe » ou « Join group ». Reviens ici et ouvre Google Play avec le même compte. Choisis « Devenir testeur », puis télécharge le jeu. Les 14 jours commencent à l’inscription sur Google Play.</p></details>
-        <details><summary data-t="accessQuestion">Google Play affiche « Application indisponible »</summary><p data-t="status">Vérifie que tu as rejoint le groupe avec le compte utilisé dans le Play Store. Si tu viens de le faire, réessaie un peu plus tard.</p></details>
+        <details><summary data-t="accessQuestion">Jeu indisponible ou « Élément introuvable » sur Google Play</summary><p data-t="status">Si Google Play confirme que tu es testeur, garde ton inscription. Vérifie que le Play Store utilise le compte Google du groupe. Dans 10 minutes, rouvre cette page dans Chrome et réessaie à l’étape 2. Si le problème persiste, écris-nous à support@iinestudio.com.</p></details>
         <details><summary data-t="q3">Je suis déjà en test interne</summary><p data-t="a3">Pour passer au test fermé, rejoins le groupe puis quitte le test interne sur Google Play. Utilise ensuite le deuxième bouton pour confirmer ton inscription au test fermé.</p></details>
         <details><summary data-t="q4">Le jeu est déjà installé</summary><p data-t="a4">Choisis « Mettre à jour ». Si seule la désinstallation est proposée, contacte-nous avant de risquer de perdre tes points.</p></details>
         <details><summary data-t="q5">Mes données et mon départ du test</summary><p><span data-t="a5">Le propriétaire du groupe peut voir ton adresse pour gérer les inscriptions. Tu peux quitter le test sur Google Play et le groupe dans Google Groups à tout moment. Pour toute question, écris à</span> <a class="contact" href="mailto:support@iinestudio.com">support@iinestudio.com</a></p></details>

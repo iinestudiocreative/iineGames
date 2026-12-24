@@ -63,7 +63,16 @@ header { background: #0a0a0b99; padding: 10px 0; backdrop-filter: blur(20px); }
     color: white;
 }
 .play-link:hover { background: white; color: var(--bg-dark); transform: scale(1.05); }
-.invite-help { margin-top: 18px; font-size: 13px; color: var(--muted); text-wrap: balance; }
+.install-help {
+    margin-top: 16px;
+    max-width: 52ch;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e4e4ec;
+    text-wrap: pretty;
+}
+.install-help strong { color: #e8d2ff; font-weight: 600; }
+.invite-help { margin-top: 10px; font-size: 13px; color: var(--muted); text-wrap: balance; }
 .contact { color: #e8d2ff; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Keep the original artwork's transparent margins out of the grid calculation. */

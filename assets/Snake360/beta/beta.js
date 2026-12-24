@@ -11,7 +11,7 @@ const messages = {
     "skip": "Skip to content",
     "head": "Join the Android beta",
     "intro": "Use the same Google account for both steps.",
-    "status": "Check that you joined the group with the same account you use in the Play Store. If you just joined, try again a little later.",
+    "status": "If Google Play says you’re a tester, stay enrolled. Check that the Play Store is using the Google account you used to join the group. In 10 minutes, open this page in Chrome and try step 2 again. If you still need help, email support@iinestudio.com.",
     "shot": "Snake360 on two phones in dark and light themes",
     "feedback": "Already testing?",
     "send": "Send feedback",
@@ -35,7 +35,9 @@ const messages = {
     "inviteBody": "Hello, I’d like to test Snake360 on Android. Could you invite this Google Play address? Thank you!",
     "stepGroup": "Join the Snake360 Beta group, then return here.",
     "stepPlay": "Join the test on Google Play and install the game.",
-    "accessQuestion": "Google Play says “App not available”"
+    "accessQuestion": "Google Play says “Item not found” or “App not available”",
+    "installQuestion": "Can’t find the game after joining?",
+    "installRetry": "Try step 2 again in 10 minutes with the same Google account."
   },
   "ja": {
     "title": "Snake360 • Android クローズドテスト | iineGames",
@@ -44,7 +46,7 @@ const messages = {
     "skip": "本文へ移動",
     "head": "Android 版ベータテストに参加",
     "intro": "どちらの手順でも同じ Google アカウントを使用してください。",
-    "status": "グループに参加したアカウントと Play ストアのアカウントが同じか確認してください。参加したばかりの場合は、少し待ってからもう一度お試しください。",
+    "status": "テスター登録が完了している場合は、退会する必要はありません。グループに参加した Google アカウントを Play ストアでも使っているか確認してください。10分後に Chrome でこのページを開き、手順2をもう一度お試しください。解決しない場合は support@iinestudio.com までご連絡ください。",
     "shot": "2台のスマートフォンに表示された Snake360 のダークテーマとライトテーマ",
     "feedback": "参加中の方へ",
     "send": "感想を送る",
@@ -68,7 +70,9 @@ const messages = {
     "inviteBody": "Android 版 Snake360 のテストへの参加を希望します。この Google Play のアドレスに招待をお願いします。",
     "stepGroup": "Snake360 Beta グループに参加し、このページに戻ります。",
     "stepPlay": "Google Play でテストに登録し、ゲームをインストールします。",
-    "accessQuestion": "Google Play に「アプリを利用できません」と表示される場合"
+    "accessQuestion": "Google Play でゲームが見つからない、または利用できない場合",
+    "installQuestion": "参加後にゲームが見つかりませんか？",
+    "installRetry": "10分後に同じ Google アカウントで手順2をもう一度お試しください。"
   }
 };
 
