@@ -11,6 +11,10 @@ const lensCopy = {
     '反射を細かく調整し、映像の明るさに反応するフレアをPremiere Proで作れます。'
   ],
   browse: ['Voir les 16 styles', 'Explore all 16 styles', '16種類のスタイルを見る'],
+  seek: ['Position dans la vidéo', 'Video position', '再生位置'],
+  sound: ['Son', 'Sound', '音声'],
+  fullscreen: ['Plein écran', 'Fullscreen', '全画面表示'],
+  watchTrailer: ['Voir la vidéo', 'Watch the video', '動画を見る'],
   sceneLink: ['Voir en situation', 'See the flares in a scene', 'シーンでの使用例を見る'],
   settings: ['Explorer les réglages', 'Explore the controls', '調整機能を見る'],
   styles: ['16 styles de lumière', '16 flare styles', '16種類のフレア'],

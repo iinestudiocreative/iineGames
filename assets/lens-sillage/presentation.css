@@ -86,6 +86,56 @@ img { display: block; max-width: 100% }
 .lens-discover:hover svg { transform: translateX(4px) }
 .lens-settings-link { font-size: .93rem; color: var(--lens-dim); text-underline-offset: .32em }
 .lens-settings-link:hover { color: var(--lens-ink); text-decoration: underline }
+.lens-trailer { position: relative; background: black }
+.lens-trailer.expanded { position: fixed; inset: 0; z-index: 10 }
+body:has(.lens-trailer.expanded) { overflow: hidden }
+.lens-trailer.expanded video, .lens-trailer:fullscreen video { height: 100%; max-height: none; object-fit: contain }
+.film-seek {
+  position: absolute;
+  inset: auto 0 0;
+  appearance: none;
+  width: 100%;
+  height: 16px;
+  margin: 0;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background: linear-gradient(to right, white var(--played, 0%), #ffffff38 0) bottom / 100% 3px no-repeat;
+}
+.film-seek::-webkit-slider-thumb { appearance: none; width: 0; height: 0 }
+.film-seek::-moz-range-thumb { border: none; width: 0; height: 0 }
+.film-seek::-moz-range-track { background: transparent }
+.film-actions {
+  position: absolute;
+  bottom: 18px;
+  right: 16px;
+  display: flex;
+  gap: 6px;
+}
+.film-actions button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  color: white;
+  background: #0008;
+  cursor: pointer;
+}
+.film-actions button:hover { background: #000c }
+.film-actions svg { width: 22px; stroke: currentColor; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round }
+.film-actions [aria-pressed="false"] .on,
+.film-actions [aria-pressed="true"] .off { display: none }
+.lens-trailer video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100svh - 68px);
+  object-fit: cover;
+  background: #000;
+}
 .lens-gallery { padding-block: clamp(2.4rem, 7vw, 5rem) }
 .lens-wrap h2 { font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 720; letter-spacing: -.054em }
 .lens-section-copy { margin-top: .9rem; max-width: 56ch; color: var(--lens-dim); font-size: 1.05rem }

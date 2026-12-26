@@ -8,9 +8,10 @@
   <title>Lens Sillage · iineGames</title>
   <link rel="icon" type="image/png" href="assets/Logo/Logo%20Circle_iineGames_white.png">
   <link rel="stylesheet" href="assets/site-chrome.css">
-  <link rel="stylesheet" href="assets/lens-sillage/presentation.css?v=6">
+  <link rel="stylesheet" href="assets/lens-sillage/presentation.css?v=12">
+  <script defer src="assets/lens-sillage/player.js?v=3"></script>
   <script defer src="assets/site-chrome.js"></script>
-  <script defer src="assets/lens-sillage/language.js?v=7"></script>
+  <script defer src="assets/lens-sillage/language.js?v=11"></script>
   <script defer src="assets/lens-sillage/gallery.js?v=2"></script>
 </head>
 <body id="top">
@@ -35,9 +36,34 @@
             <span data-lens="browse">Voir les 16 styles</span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
           </a>
+          <a class="lens-settings-link" href="#trailer" data-lens="watchTrailer">Voir la vidéo</a>
           <a class="lens-settings-link" href="#en-situation" data-lens="sceneLink">Voir en situation</a>
           <a class="lens-settings-link" href="#reglages" data-lens="settings">Explorer les réglages</a>
         </div>
+      </div>
+    </section>
+
+    <section class="lens-trailer" id="trailer" aria-label="Lens Sillage">
+      <video loop playsinline autoplay disablepictureinpicture disableremoteplayback preload="metadata" width="1920" height="1080"
+             poster="assets/lens-sillage/trailer.jpg" aria-label="Lens Sillage">
+        <source src="assets/lens-sillage/trailer.mp4" type="video/mp4">
+        <a href="assets/lens-sillage/trailer.mp4" data-lens="watchTrailer">Voir la vidéo</a>
+      </video>
+      <input class="film-seek" type="range" min="0" max="100" step="any" value="0" data-lens-label="seek">
+      <div class="film-actions">
+        <button type="button" data-lens-label="sound" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 9h4l5-4v14l-5-4H3z"/>
+            <path class="off" d="m16 10 5 5m0-5-5 5"/>
+            <path class="on" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
+          </svg>
+        </button>
+        <button type="button" data-lens-label="fullscreen" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="off" d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/>
+            <path class="on" d="M9 4v5H4m16 0h-5V4M4 15h5v5m6 0v-5h5"/>
+          </svg>
+        </button>
       </div>
     </section>
 
